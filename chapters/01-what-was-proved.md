@@ -1,0 +1,25 @@
+# 1. What was proved
+
+[Chaptered explanation](../white-paper.md) · [Next chapter](02-weighted-prime-count.md)
+
+### What the proof states
+
+Start with a point on a plane. To describe it, write $`s=u+iv`$, where $`u`$ measures distance along the horizontal axis and $`v`$ measures height. The symbol $`i`$ obeys $`i^2=-1`$. The zeta function $`\zeta`$ gives a value at each input where it is defined. Places where it gives zero are its zeros. The Riemann Hypothesis says that every nontrivial zero has $`u=1/2`$. The known zeros at $`-2,-4,-6,\ldots`$ are called trivial zeros. The point $`s=1`$ is a pole, where the analytic function becomes singular. Lean makes this exclusion explicit because its zeta function assigns a conventional value there. [riemannHypothesis and riemannZeta_eq_zero_re](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean#L5-L8) · [the four formal statements](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Statements.lean#L3-L16) · [Original statement and its conventions](https://math.mit.edu/~drew/grh/#what-was-verified)
+
+There are three further declarations. For every positive modulus and every Dirichlet character, the L-function is nonzero to the right of the line, with the principal character at $`s=1`$ excluded. Every zero of each of those functions in the open strip $`0<u<1`$ lies on the line. The last declaration spells out that strip result for primitive characters, meaning characters that do not come from a smaller modulus. These are statements about Dirichlet L-functions. The broader families of Dedekind, Hecke and general automorphic L-functions fall outside their scope. [the three Dirichlet GRH declarations](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean#L11-L22) · [the four formal statements](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Statements.lean#L3-L16)
+
+### Why it works
+
+For real $`s>1`$ the zeta function has the familiar sum $`1+2^{-s}+3^{-s}+\cdots`$. At $`s=2`$ its first three terms give $`1+1/4+1/9=49/36`$. Its analytic continuation extends the function beyond where that series can be summed. The zero question concerns this extended function. Dirichlet L-functions replace each numerator $`1`$ by a value $`\chi(n)`$ supplied by a Dirichlet character, a periodic multiplicative rule that vanishes on integers sharing a common divisor greater than 1 with its modulus. For example, modulo 4 one character assigns $`1`$ to remainder 1, $`-1`$ to remainder 3 and $`0`$ to even numbers. Multiplicativity checks out on $`3\cdot3=9`$, where $`(-1)^2=1`$. The proof counts zeros using functions that are analytic throughout the complex plane. These are called entire functions. To get the entire version of the principal function, multiply it by $`s-1`$ to remove its pole at 1. [Clay’s official problem description](https://www.claymath.org/millennium/riemann-hypothesis/) · [New.LSeries_lambdaKResidueClass_eq_add_logDerivMean and New.integral_primeRemainder](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Zeros/PrimeError.lean#L260-L354) · [New.tendsto_logDerivMean_residue and New.isPolar_primeRemainder](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Zeros/PrimeError.lean#L358-L441)
+
+First the proof shows there can be no zero on the right of one-half. Now suppose there were one on the left, at $`0.4+2i`$ for example. The functional equation links the value there to the value at $`1-(0.4+2i)=0.6-2i`$. In the open strip its factors allow a zero to be transferred to the partner. For zeta the partner is a zero of zeta. For a Dirichlet L-function it is a zero of the function for the inverse character. In both cases the partner lies on the already excluded side. [New.grh](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/OneSidedBound.lean#L237-L267) · [New.zeros_on_line and New.zeta_zeros_on_line](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Main.lean#L25-L65)
+
+![Plot of two hypothetical points, 0.4 plus 2i and 0.6 minus 2i, on opposite sides of one-half.](../figures/critical-line-reflection.png)
+
+*Figure 1. Shading marks the right half of the strip shown. The right-half-plane theorem covers Dirichlet L-functions, with the principal character at 1 excluded. The symmetry sends $`s`$ to $`1-s`$. The two points show what would happen to a hypothetical zero. For a Dirichlet L-function the partner uses the inverse character.*
+
+### Not yet understood
+
+This section lists steps for which the explanation relies on cited results.
+
+The exact original locations of most intermediate lemmas remain to be mapped. The five final theorem types have already been compared. [Source and statement comparison](../SOURCES.md)

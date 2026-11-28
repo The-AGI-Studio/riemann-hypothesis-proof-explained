@@ -1,0 +1,12 @@
+F5 (illustration): checked 625 rank-two matrices
+  GL2=480  line_stabiliser=80  two_line_stabiliser=16
+  line_index=6  two_line_index=30  projective_lines=6
+  lower witness (1,0;1,1) retained; upper control (1,1;0,1) excluded
+F25 (admissible residue-field size): checked 390625 rank-two matrices
+  GL2=374400  line_stabiliser=14400  two_line_stabiliser=576
+  line_index=26  two_line_index=650  projective_lines=26
+  lower witness (1,0;1,1) retained; upper control (1,1;0,1) excluded
+F5 rank three: checked 1953125 matrices
+  GL3=1488000  line_stabiliser=48000  full_flag_stabiliser=8000
+  line_index=31  full_flag_index=186
+  relation: 31 * 6 = 186

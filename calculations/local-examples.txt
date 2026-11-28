@@ -1,0 +1,6 @@
+Derivative at scale 3 for X1^2 X2: 27
+Long-gap move orders: [0, -9, -1]; with rest depths: [1, 1, 1]
+Tie residual: 25 modulo 125; kernel size: 5
+Matrix remainder 625 I - M M': ((609, -28), (0, 609))
+Paired Euler factors at alpha = d = 1 and zeta = -1 give -4 after multiplication by zeta.
+Gaussian-overlap bound at distance 10: 1/25 times the squared norm.
