@@ -1,0 +1,433 @@
+{
+  "actual_axiom_closure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": 209643,
+    "expressions": 93313601,
+    "format": "3.1.0",
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    },
+    "root": "riemannHypothesis",
+    "root_kind": "thm",
+    "root_offset": 5172007026,
+    "root_type_constant": "RiemannHypothesis",
+    "root_type_definition": {
+      "name": "RiemannHypothesis",
+      "offset": 351097953,
+      "row_sha256": "d155696e2a0176b39ffa488b21665a45f5b6a954283aca292cf5a5396fdc0e23",
+      "type_expr": 3,
+      "value_expr": 6114949
+    },
+    "root_type_expr": 93308900,
+    "root_value_expr": 93308903,
+    "witnesses": [
+      {
+        "axiom": "Classical.choice",
+        "declaration": "Classical.choice",
+        "declaration_path": [
+          "riemannHypothesis",
+          "RiemannHypothesis",
+          "riemannZeta",
+          "HurwitzZeta.hurwitzZetaEven",
+          "Complex.instDecidableEq",
+          "Classical.decEq",
+          "Classical.propDecidable",
+          "Classical.choice"
+        ],
+        "offset": 2483336,
+        "offsets": [
+          5172007026,
+          351097953,
+          351095977,
+          351095704,
+          19824330,
+          19824010,
+          2548373,
+          2483336
+        ]
+      },
+      {
+        "axiom": "Quot.sound",
+        "declaration": "Quot.sound",
+        "declaration_path": [
+          "riemannHypothesis",
+          "RiemannHypothesis",
+          "riemannZeta",
+          "HurwitzZeta.hurwitzZetaEven",
+          "Complex.instDecidableEq",
+          "Classical.decEq",
+          "Classical.propDecidable",
+          "Classical.propDecidable._proof_1",
+          "Classical.em",
+          "funext",
+          "Quot.sound"
+        ],
+        "offset": 1124474,
+        "offsets": [
+          5172007026,
+          351097953,
+          351095977,
+          351095704,
+          19824330,
+          19824010,
+          2548373,
+          2547926,
+          2546599,
+          1129117,
+          1124474
+        ]
+      },
+      {
+        "axiom": "propext",
+        "declaration": "propext",
+        "declaration_path": [
+          "riemannHypothesis",
+          "RiemannHypothesis",
+          "riemannZeta",
+          "HurwitzZeta.hurwitzZetaEven",
+          "Complex.instDecidableEq",
+          "Classical.decEq",
+          "Classical.propDecidable",
+          "Classical.propDecidable._proof_1",
+          "Classical.em",
+          "propext"
+        ],
+        "offset": 978823,
+        "offsets": [
+          5172007026,
+          351097953,
+          351095977,
+          351095704,
+          19824330,
+          19824010,
+          2548373,
+          2547926,
+          2546599,
+          978823
+        ]
+      }
+    ]
+  },
+  "axiom_audit_controls": {
+    "clean_axioms": [],
+    "malformed_format_error": "line 1: requires lean4export format 3.1.0",
+    "missing_declaration_error": "line 27 thm: forward or missing declarations: ['Missing']",
+    "missing_root_error": "root declaration not found: Absent",
+    "mutation_detected": true,
+    "mutual_forward_axioms": [
+      "MutualAxiom"
+    ],
+    "mutual_forward_witness": [
+      "MutualRoot",
+      "Shared",
+      "IOne",
+      "COne",
+      "ITwo",
+      "CTwo",
+      "MutualAxiom"
+    ],
+    "non_theorem_error": "root is not a theorem with a proof: helper (def)",
+    "ok": true,
+    "ordinary_mutual_forward_axioms": [
+      "OrdinaryAxiom"
+    ],
+    "ordinary_mutual_forward_witness": [
+      "OrdinaryRoot",
+      "First",
+      "Later",
+      "OrdinaryAxiom"
+    ],
+    "ordinary_mutual_missing_error": "end of export: unresolved declarations ['Later']",
+    "planted_axioms": [
+      "TypeOnly",
+      "ValueOnly"
+    ],
+    "planted_witnesses": {
+      "TypeOnly": [
+        "Planted",
+        "TypeOnly"
+      ],
+      "ValueOnly": [
+        "Planted",
+        "helper",
+        "ValueOnly"
+      ]
+    },
+    "root_type_definition_control": {
+      "name": "TypeDef",
+      "offset": 1045,
+      "row_sha256": "fe2647c792c233ffdc97309b7a30cf0812aa3dd724ddaba948afceac4923afb2",
+      "type_expr": 0,
+      "value_expr": 0
+    },
+    "whole_environment_fallback": false
+  },
+  "axiom_audit_elapsed_seconds": 1130.66,
+  "checker": {
+    "binary": {
+      "bytes": 3245160,
+      "sha256": "f8392fb225aa57afcab5abfb90c39a85bb45a5266b53572c7a07261fe3bbeca1"
+    },
+    "cargo": "cargo 1.96.0 (30a34c682 2026-05-25)\nrelease: 1.96.0\ncommit-hash: 30a34c6821b57de0aaec83a901aca39f88f6778c\ncommit-date: 2026-05-25\nhost: x86_64-unknown-linux-gnu\nlibgit2: 1.9.2 (sys:0.20.4 vendored)\nlibcurl: 8.19.0-DEV (sys:0.4.87+curl-8.19.0 vendored ssl:OpenSSL/3.5.4)\nssl: OpenSSL 3.5.4 30 Sep 2025\nos: Ubuntu 24.4.0 (noble) [64-bit]",
+    "cargo_lock": {
+      "bytes": 2210,
+      "sha256": "a19397f28ed3c9f03477d3923f0239ca7b33cc637627434ecaf4363c4473cfb9"
+    },
+    "name": "con-ron",
+    "reused_from_prior_receipt": true,
+    "rustc": "rustc 1.96.0 (ac68faa20 2026-05-25)\nbinary: rustc\ncommit-hash: ac68faa20c58cbccd01ee7208bf3b6e93a7d7f96\ncommit-date: 2026-05-25\nhost: x86_64-unknown-linux-gnu\nrelease: 1.96.0\nLLVM version: 22.1.2",
+    "rustup_installer": {
+      "bytes": 20838840,
+      "sha256": "4acc9acc76d5079515b46346a485974457b5a79893cfb01112423c89aeb5aa10",
+      "url": "https://static.rust-lang.org/rustup/archive/1.29.0/x86_64-unknown-linux-gnu/rustup-init"
+    },
+    "source_commit": "3f22699b8fd370f97fa9a784f7df7c5decf8e100"
+  },
+  "checker_fixture": {
+    "files": {
+      "mc.challenge.bad.ndjson": {
+        "bytes": 7671,
+        "sha256": "aefe0d708f3d0ad6c0fa194bedf2b37e03da34d54105d3d317cbbc5870d3700d"
+      },
+      "mc.challenge.good.ndjson": {
+        "bytes": 7672,
+        "sha256": "13e78e37f5706d6a242071396012cac61f7e2089e45d0507a39fb28ac034636d"
+      },
+      "mc.solution.ndjson": {
+        "bytes": 7675,
+        "sha256": "4b72cb6e3c590d8bacd1e0ade5c0204643d1da82d63fa3617f3ba458181c5548"
+      }
+    },
+    "format": "3.1.0",
+    "semantic_rejection": true,
+    "source": "https://raw.githubusercontent.com/leanprover/con-ron/3f22699b8fd370f97fa9a784f7df7c5decf8e100/crates/con-ron/tests/fixtures/ind_mutual_sort_defeq.ndjson",
+    "source_git_blob": "0e72c8a9e93cd7cc11aef243bc3e6f62cccf644e",
+    "valid_result": {
+      "challenge_declarations": 3,
+      "justified": [
+        "MC.self"
+      ],
+      "solution_declarations": 3,
+      "verified": true
+    }
+  },
+  "commands": [
+    {
+      "argv": [
+        "/content/riemann-compact-replay/target/release/con-ron",
+        "--verified",
+        "--jobs=1",
+        "--compare",
+        "--",
+        "mc.challenge.good.ndjson",
+        "mc.solution.ndjson"
+      ],
+      "cwd": "/content/riemann-compact-replay/fixture-repair-01",
+      "elapsed_seconds": 0.064,
+      "exit_status": 0,
+      "label": "control-valid",
+      "started_at_utc": "2026-11-29T02:17:23.152909+00:00",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr_file": "control-valid.stderr.txt",
+      "stdout": {
+        "bytes": 176,
+        "sha256": "8335af9637d22c183bf187032d80365de22387d61f6c4d01e0e09bb7fc73acf1"
+      },
+      "stdout_file": "control-valid.stdout.txt"
+    },
+    {
+      "argv": [
+        "/content/riemann-compact-replay/target/release/con-ron",
+        "--verified",
+        "--jobs=1",
+        "--compare",
+        "--",
+        "mc.challenge.bad.ndjson",
+        "mc.solution.ndjson"
+      ],
+      "cwd": "/content/riemann-compact-replay/fixture-repair-01",
+      "elapsed_seconds": 0.065,
+      "exit_status": 1,
+      "label": "control-invalid",
+      "started_at_utc": "2026-11-29T02:17:23.218243+00:00",
+      "stderr": {
+        "bytes": 166,
+        "sha256": "65486292e50dc7e92936db88fa342056aabd6b6228730bb27a67f9fd4a7bd57f"
+      },
+      "stderr_file": "control-invalid.stderr.txt",
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout_file": "control-invalid.stdout.txt"
+    },
+    {
+      "argv": [
+        "/content/riemann-compact-replay/target/release/con-ron",
+        "--verified",
+        "--jobs=2",
+        "--compare",
+        "--",
+        "challenge.ndjson",
+        "solution.ndjson"
+      ],
+      "cwd": "/content/riemann-compact-replay/fixture-repair-01",
+      "elapsed_seconds": 527.286,
+      "exit_status": 0,
+      "label": "proof-comparison",
+      "resource_log": {
+        "bytes": 859,
+        "sha256": "d539713608cfb05d259cc6624fd76a3f96f5ba9fa821e560b07ac98713a9d63e"
+      },
+      "resource_log_file": "proof-comparison.time.txt",
+      "started_at_utc": "2026-11-29T02:23:22.511486+00:00",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr_file": "proof-comparison.stderr.txt",
+      "stdout": {
+        "bytes": 478,
+        "sha256": "20f2bc7ad5257523881ea372d9ec2290bf088cbd75d1683515774d8211e1efcc"
+      },
+      "stdout_file": "proof-comparison.stdout.txt"
+    }
+  ],
+  "decoder": [
+    "python",
+    "zstandard"
+  ],
+  "finished_at_utc": "2026-11-29T02:51:00.462525+00:00",
+  "fixture_repair": {
+    "original_cell_manifest": {
+      "CELL-01-REPLAY-SETUP.py": "b34c25188760f979c7102ca5dc8344120783167c484a7329af7f2b4fdab54d3f",
+      "CELL-02-AXIOM-AUDIT.py": "e3e891fdece8b9c060cad8765fc04bb9904f1f0d82a86896e5c3eb8771b59384",
+      "CELL-03-RUN-AND-SAVE.py": "415c64d633d3efdfa6b33fcdf503d210dea3506bcd8e0222c05a027d67f4f11f"
+    },
+    "prior_diagnostic": "con-ron: fixture-challenge.ndjson:51: unknown key (byte 14)",
+    "prior_receipt_sha256": "b71fcb74fb96ef913a70ee08e72c3a0d276908dd44809aa7e83485f742989727",
+    "prior_stderr": {
+      "bytes": 60,
+      "sha256": "0793b64673bc4afe60e842df1b14ce734959ff3a660a2482a5988e06f436081e"
+    },
+    "replacement_axiom_cell_sha256": "d87681656142cd9061de4b99d89474fff6edbad952207c23a60df091df41baa6"
+  },
+  "input_pins": {
+    "challenge": {
+      "decoded_sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694",
+      "decoded_size": 354827875,
+      "packed_sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05",
+      "packed_size": 46679352,
+      "url": "https://math.mit.edu/~drew/shortgrh/challenge.ndjson.zst"
+    },
+    "solution": {
+      "decoded_sha256": "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b",
+      "decoded_size": 5172274528,
+      "packed_sha256": "d558294b0c2c659b76118cc8af8aa24c42464a22e1c0180440fa46997a4518c3",
+      "packed_size": 664051500,
+      "url": "https://math.mit.edu/~drew/shortgrh/compact-solution.ndjson.zst"
+    }
+  },
+  "mathlib_definition_source": "def RiemannHypothesis : Prop :=\n  ∀ (s : ℂ) (_ : riemannZeta s = 0) (_ : ¬∃ n : ℕ, s = -2 * (n + 1)) (_ : s ≠ 1), s.re = 1 / 2",
+  "measured_inputs": {
+    "challenge": {
+      "compressed": {
+        "bytes": 46679352,
+        "sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05"
+      },
+      "decoded": {
+        "bytes": 354827875,
+        "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+      }
+    },
+    "solution": {
+      "compressed": {
+        "bytes": 664051500,
+        "sha256": "d558294b0c2c659b76118cc8af8aa24c42464a22e1c0180440fa46997a4518c3"
+      },
+      "decoded": {
+        "bytes": 5172274528,
+        "sha256": "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b"
+      }
+    }
+  },
+  "operator_confirmed_private_cpu": true,
+  "proof_checker_exit_status": 0,
+  "proof_comparison": {
+    "challenge_declarations": 52173,
+    "justified": [
+      "LFunction_eq_zero_re",
+      "LFunction_eq_zero_re_of_isPrimitive",
+      "LFunction_ne_zero_of_half_lt_re",
+      "riemannHypothesis",
+      "riemannZeta_eq_zero_re"
+    ],
+    "solution_declarations": 204583,
+    "verified": true
+  },
+  "runner": {
+    "executed_cell_sha256_lf": {
+      "CELL-02B-AXIOM-AUDIT-REPAIR.py": null,
+      "CELL-04-FIXTURE-REPAIR.py": null
+    },
+    "version": "riemann-compact-colab-1"
+  },
+  "runtime_at_start": {
+    "cpu_model": "AMD EPYC 7B12",
+    "cpu_threads_visible": 2,
+    "effective_available_ram_bytes": 12367749120,
+    "gpu_device_visible": false,
+    "host_available_ram_bytes": 12367749120,
+    "host_ram_bytes": 13605818368,
+    "kernel": "6.6.159+",
+    "machine": "x86_64",
+    "python": "3.13.18",
+    "scratch_free_bytes": 241603235840,
+    "timed_at_utc": "2026-11-29T02:17:22.952530+00:00"
+  },
+  "runtime_before_checker": {
+    "cpu_model": "AMD EPYC 7B12",
+    "cpu_threads_visible": 2,
+    "effective_available_ram_bytes": 12364427264,
+    "gpu_device_visible": false,
+    "host_available_ram_bytes": 12364427264,
+    "host_ram_bytes": 13605818368,
+    "kernel": "6.6.159+",
+    "machine": "x86_64",
+    "python": "3.13.18",
+    "scratch_free_bytes": 235365355520,
+    "timed_at_utc": "2026-11-29T02:23:22.509258+00:00"
+  },
+  "runtime_before_exports": {
+    "cpu_model": "AMD EPYC 7B12",
+    "cpu_threads_visible": 2,
+    "effective_available_ram_bytes": 12380037120,
+    "gpu_device_visible": false,
+    "host_available_ram_bytes": 12380037120,
+    "host_ram_bytes": 13605818368,
+    "kernel": "6.6.159+",
+    "machine": "x86_64",
+    "python": "3.13.18",
+    "scratch_free_bytes": 241603203072,
+    "timed_at_utc": "2026-11-29T02:17:23.297024+00:00"
+  },
+  "source": {
+    "compact_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "lean_version": "4.35.0",
+    "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "stage": "finished",
+  "started_at_utc": "2026-11-29T02:17:22.952072+00:00",
+  "status": "PASS",
+  "theorem_source": "theorem riemannHypothesis : RiemannHypothesis := New.zeta_zeros_on_line New.grh",
+  "zstandard_version": "0.25.0"
+}

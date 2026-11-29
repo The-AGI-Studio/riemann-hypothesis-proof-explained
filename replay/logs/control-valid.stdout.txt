@@ -1,0 +1,2 @@
+con-ron: accepted 3 declarations, 1 axioms justified by the solution mc.solution.ndjson (3 declarations accepted) (--verified)
+con-ron: axiom MC.self justified by the solution
