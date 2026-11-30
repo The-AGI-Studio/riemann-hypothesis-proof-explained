@@ -406,9 +406,11 @@
   "one-page.md": [
     "GAPS.md",
     "README.md",
+    "SOURCES.md",
     "STUDY-GUIDE.md",
     "chapters/01-what-was-proved.md",
     "chapters/02-weighted-prime-count.md",
+    "chapters/09-verification-and-open-work.md",
     "replay/README.md",
     "ten-part-guide.md",
     "white-paper.md"

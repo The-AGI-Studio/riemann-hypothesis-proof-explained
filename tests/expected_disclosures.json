@@ -1,0 +1,49 @@
+{
+  "DERIVATIONS.md": [
+    "AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation."
+  ],
+  "FIGURES.md": [
+    "AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation."
+  ],
+  "GAPS.md": [
+    "AI agents drafted this explanation for The Million Dollar AI Studio Ltd. Independent AI reviewers checked earlier drafts. No human mathematician has reviewed it. We ran one proof checker on the published compact export and its matching challenge in a CPU Colab notebook. We did not build the Lean project, regenerate its export or replay the original long edition. [Compact replay and evidence](replay/README.md) The deep inputs to the three central estimates are used by citation.",
+    "We follow the shorter, readable edition of the Lean proof. We compared the five final theorem statements across editions and reproduced selected examples. The published verification records describe formal checks of both releases. This explanation takes its deep inputs from cited Lean results. At this edition’s freeze we had read 156 of the 175,187 Lean source files in the public original repository in full, covering 13,209 lines. One file had been read in part, and 175,030 were unread. The reading ledger is not published with this edition. The published verification records describe the checks of the original release."
+  ],
+  "OTHER-EXPLANATIONS.md": [
+    "AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation."
+  ],
+  "README.md": [
+    "This guide explains a formal proof of the Riemann Hypothesis that Levent Alpöge released on 20 November 2026. He describes developing it with Claude. AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not write or discover the proof. The guide follows the readable edition of a shorter Lean rewrite of that proof at three levels: a one-page explanation, a ten-part worked guide and a chaptered account. It includes worked examples you can reproduce and links to exact Lean declarations. We replayed the published proof export of the rewrite’s separate compact edition with one checker. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation. [Replay evidence](replay/README.md) · [Source coverage](GAPS.md)"
+  ],
+  "SOURCES.md": [
+    "AI agents drafted this explanation for The Million Dollar AI Studio Ltd. Independent AI reviewers checked earlier drafts. No human mathematician has reviewed it. We ran one proof checker on the published compact export and its matching challenge in a CPU Colab notebook. We did not build the Lean project, regenerate its export or replay the original long edition. [Compact replay and evidence](replay/README.md) The deep inputs to the three central estimates are used by citation.",
+    "We follow the shorter, readable Lean edition. We compared the five final statements across editions and recomputed selected examples. The teams named above ran the formal proof checks. The original repository lists 175,187 Lean source files. The full original archive download was refused. Our reading covers a small part of the original, including the five final statements. [Pinned original repository](https://github.com/leanprover-community/riemann-hypothesis/tree/40e56bab026552e089d7afcfeff08d2defb9c005) · [Cited inputs and coverage](GAPS.md)"
+  ],
+  "STUDY-GUIDE.md": [
+    "AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation."
+  ],
+  "WHY-IT-MATTERS.md": [
+    "AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation."
+  ],
+  "calculations/LEDGER.md": [
+    "AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation."
+  ],
+  "calculations/README.md": [
+    "AI agents drafted this explanation for The Million Dollar AI Studio Ltd. Independent AI reviewers checked earlier drafts. No human mathematician has reviewed it. We ran one proof checker on the published compact export and its matching challenge in a CPU Colab notebook. We did not build the Lean project, regenerate its export or replay the original long edition. [Compact replay and evidence](../replay/README.md) The deep inputs to the three central estimates are used by citation.",
+    "We follow the shorter, readable edition of the Lean proof. We compared the five final theorem statements across editions and reproduced selected examples. The checking teams named above ran the formal proof. The [list of cited inputs and coverage](../GAPS.md) records the dependencies and the extent of the original-edition reading."
+  ],
+  "one-page.md": [
+    "AI agents drafted this explanation for The Million Dollar AI Studio Ltd. Independent AI reviewers checked earlier drafts. No human mathematician has reviewed it. We ran one proof checker on the published compact export and its matching challenge in a CPU Colab notebook. We did not build the Lean project, regenerate its export or replay the original long edition. [Compact replay and evidence](replay/README.md) The deep inputs to the three central estimates are used by citation. [Sources](SOURCES.md) · [Cited inputs and coverage](GAPS.md)",
+    "The estimates that give enough short directions and the minimum volume still rely on cited results. The public repository lists the original edition’s 175,187 Lean files. The full archive download was refused. Our reading covers a small part of the original, including the five final statements. The [ten-part guide](ten-part-guide.md) gives the next set of calculations, and the [chaptered explanation](white-paper.md) names the inputs it uses."
+  ],
+  "replay/README.md": [
+    "AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation."
+  ],
+  "ten-part-guide.md": [
+    "AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation."
+  ],
+  "white-paper.md": [
+    "AI agents drafted this explanation for The Million Dollar AI Studio Ltd. Independent AI reviewers checked earlier drafts. No human mathematician has reviewed it. We ran one proof checker on the published compact export and its matching challenge in a CPU Colab notebook. We did not build the Lean project, regenerate its export or replay the original long edition. [Compact replay and evidence](replay/README.md)",
+    "We follow the shorter, readable Lean edition. We compared the five final statements across editions and recomputed selected examples. The published checks above cover more than our replay of the compact export. The 66 groups of cited inputs include the deep results used for the three central estimates. The original source inventory lists every Lean path. We have read only a small portion of those files. [Cited inputs and coverage](GAPS.md)"
+  ]
+}

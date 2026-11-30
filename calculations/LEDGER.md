@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Worked derivations](../DERIVATIONS.md) · [Run the scripts](README.md)
 
+AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation.
+
 A row identifies a calculation by its inputs, operation and output. Repeated appearances in the reading guides point to the same calculation. A finite calculation checks one example. The corresponding general result and its premises are linked in the chapter or the derivations index.
 
 ## Calculations with runnable checks
@@ -42,6 +44,6 @@ The plot of zeta zeros reconstructs the figure from tabulated values. It does no
 
 ## Coverage
 
-The [source block inventory](source-block-inventory.csv) maps every nonblank line in the chapter and entry-page set to a file and line range. It includes prose without mathematical notation because calculations are sometimes written in words. Its flags are for finding passages to read. They do not decide whether a block is a calculation, a definition, a repeated example or a cited result. Every block begins as unclassified.
+The [source block inventory](source-block-inventory.csv) maps every nonblank line in the chapters and entry pages, including this ledger, to a file and line range. Regenerate it with `python -B calculations/build_block_inventory.py --output calculations/source-block-inventory.csv`. It includes prose without mathematical notation because calculations are sometimes written in words. Its flags are for finding passages to read. They do not decide whether a block is a calculation, a definition, a repeated example or a cited result. Every block begins as unclassified.
 
 To add a completed ledger row, read the source passage, state the inputs and output, attach the run command, reproduce the expected result and link the figure if there is one. The ledger is complete only after the full inventory has been read and classified and every calculation has a checked reproduction. The [general results used by citation](../GAPS.md) remain listed separately.

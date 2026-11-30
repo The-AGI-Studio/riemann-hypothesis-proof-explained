@@ -170,8 +170,13 @@ def zero_chart(palette):
     for height in ZERO_HEIGHTS:
         elements.append(f'<circle cx="{number(x_at(.5))}" cy="{number(y_at(height))}" r="5.4" fill="{exact}"/>')
     elements.extend((
+        line(x_at(.5)+5.4, y_at(ZERO_HEIGHTS[0]), x_at(.5)+13, y_at(ZERO_HEIGHTS[0]),
+             ink, 1.5, 'data-label-for="1st"'),
+        f'<polyline points="{number(x_at(.5)+2.7)},{number(y_at(ZERO_HEIGHTS[-1])-2.7*sqrt(3))} '
+        f'{number(x_at(.5)+9)},118 {number(x_at(.5)+13)},118" '
+        f'fill="none" stroke="{ink}" stroke-width="1.5" data-label-for="10th"/>',
         label(x_at(.5)+18, y_at(ZERO_HEIGHTS[0])+5, "1st  ·  14.134725…", ink, 17),
-        label(x_at(.5)+18, 153, "10th  ·  49.773832…", ink, 17),
+        label(x_at(.5)+18, 113, "10th  ·  49.773832…", ink, 17),
         label(x_at(.5), 550, "Horizontal coordinate (real part)", ink, 18, "middle"),
         label(x_at(.5), 82, "Critical line", exact, 18, "middle", "700"),
     ))

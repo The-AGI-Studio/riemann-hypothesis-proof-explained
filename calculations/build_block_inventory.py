@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ENTRY_PAGES = (
     "README.md", "one-page.md", "STUDY-GUIDE.md", "ten-part-guide.md", "white-paper.md",
     "WHY-IT-MATTERS.md", "DERIVATIONS.md", "GAPS.md", "SOURCES.md", "OTHER-EXPLANATIONS.md",
-    "FIGURES.md", "calculations/README.md", "replay/README.md",
+    "FIGURES.md", "calculations/README.md", "calculations/LEDGER.md", "replay/README.md",
 )
 FENCE = re.compile(r"^ {0,3}(" + chr(96) + r"{3,}|~{3,})([^\n]*)$")
 PARAGRAPH_FLAGS = re.compile(r"\b(?:comput\w*|multipl\w*|cancel\w*|count\w*|simplif\w*|example|gives|equal\w*)\b", re.I)

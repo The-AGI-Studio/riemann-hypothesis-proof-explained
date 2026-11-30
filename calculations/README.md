@@ -34,8 +34,11 @@ Both figure scripts use only Python 3.11 or later and its standard library. The 
 ```console
 python -B calculations/rebuild_public_figures.py --output reproduced-figures
 python -B calculations/rebuild_chapter_figures.py --output reproduced-figures
+python -B calculations/check_figure_layout.py
 ```
 
 The first command reproduces the published prime count, divisor examples and matrix calculations. Its [expected output](public-figures.txt) includes planted controls for an invalid cutoff and an overly narrow band. The second command checks the finite input calculations used for Chapters 2–8, then draws the [chapter figures](../FIGURES.md). The [expected status](chapter-figures.txt) reports whether those checks passed.
+
+The third command checks the saved SVGs for overlapping labels, strokes or dots through labels, spacing that collapses, and whether each zero label is closer to its own dot than to the next nearest dot. To check a fresh rebuild, pass the generated SVG paths to the script.
 
 The digitised zero heights are from Odlyzko’s table. The scripts plot those values and compute the finite examples. The [calculation ledger](LEDGER.md) identifies what remains to be scripted.

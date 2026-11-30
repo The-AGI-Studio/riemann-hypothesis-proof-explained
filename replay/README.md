@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Published verification records](../SOURCES.md#who-checked-the-proof) · [Receipt and logs](#evidence-from-this-run)
 
+AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation.
+
 Start with the [public receipt](receipt.json) and [checker output](logs/proof-comparison.stdout.txt) if you want to inspect the recorded result. To repeat the run, follow the [historical reproduction procedure](#run-the-same-check), which includes the original fixture error and its repair.
 
 We ran one independent checker in a standard two-thread CPU Google Colab notebook on 28 November 2026 Toronto time (29 November UTC). We downloaded Andrew Sutherland’s published compressed compact proof export and matching challenge, checked their compressed and decoded hashes, and supplied the decoded data to `con-ron` at commit `3f22699b8fd370f97fa9a784f7df7c5decf8e100`. The checker ran in verified comparison mode and exited **0**, accepting all five challenge statements. The source of the compact release is `72fead102f663d5c7a407964a13dc0cf9d977207`. [Published files and checks](https://math.mit.edu/~drew/shortgrh/) · [Pinned checker](https://github.com/leanprover/con-ron/tree/3f22699b8fd370f97fa9a784f7df7c5decf8e100)
