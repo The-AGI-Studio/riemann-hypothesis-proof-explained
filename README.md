@@ -2,7 +2,7 @@
 
 The Riemann Hypothesis says that all nontrivial zeros of the zeta function lie on one vertical line. This explanation follows Levent Alpöge’s proof from a weighted count of primes to that line, and shows what the proof establishes for the wider family of Dirichlet L-functions.
 
-We index [37 results derived in full from their stated inputs](DERIVATIONS.md) and list [66 groups of cited results whose proofs we leave to the sources](GAPS.md).
+We index [41 results derived from their stated inputs](DERIVATIONS.md) and list [66 ranked groups of cited results whose proofs we leave to the sources](GAPS.md).
 
 - [One-page explanation](one-page.md) starts with zeta, primes and a worked calculation.
 - [Ten-part worked guide](ten-part-guide.md) follows the argument from the prime count to the line.
