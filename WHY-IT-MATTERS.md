@@ -4,6 +4,8 @@
 
 The Riemann Hypothesis gives a limit on how far a smooth estimate can miss the actual number of primes. The statement that produces that limit looks quite different. It says that every nontrivial zero of the zeta function has horizontal coordinate **½**. [Clay’s problem description](https://www.claymath.org/millennium/riemann-hypothesis/) · [Exact Lean statement](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean#L5-L8)
 
+AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation.
+
 ## How close is the estimate?
 
 Count the primes up to a cutoff. The count stays flat between primes and goes up by one at each prime. The smooth estimate, called the **logarithmic integral**, has no jumps. At 3,000 the exact count is **430**, while the estimate is about **442.76**. The miss is about **12.76**. [Definition of the logarithmic integral](https://dlmf.nist.gov/6.2.E8) · [Calculation output](calculations/public-figures.txt)

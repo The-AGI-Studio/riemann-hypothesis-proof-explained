@@ -4,6 +4,8 @@
 
 Each figure shows one object or example from its chapter. The diagrams use small cases so you can see the operation. Follow the chapter link for the hypotheses and the formal result. The [generation commands](calculations/README.md#rebuild-the-figures) produce both themes from the stated inputs.
 
+AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation.
+
 ## 1. Zeros on the line
 
 <picture>

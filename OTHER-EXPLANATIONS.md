@@ -4,6 +4,8 @@
 
 This is a comparison of public materials available on 30 November 2026. Select a source by the kind of reading it supports. It is not a ranking or a correctness assessment. Page counts describe length. Full derivations, coverage of cited results, runnable examples and reader comprehension would need to be measured in the same way across works to support a claim about depth.
 
+AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation.
+
 | Work | Where to start | What the source covers and leaves open |
 | --- | --- | --- |
 | [Michael Rubinstein, working guide for zeta](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf), v2, 22 November; [his page](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) says it was written with Claude, Codex and Gemini | For readers with analytic number theory. Start with the introduction and statement of the hypotheses. | An extended treatment of the zeta case and worked examples. It uses thirteen numbered hypotheses and leaves their full proofs to the sources. |

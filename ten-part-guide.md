@@ -4,6 +4,8 @@
 
 The proof starts with a question about zeros, answers a question about primes, then returns to the zeros. Basic algebra is enough to begin. Later sections introduce vectors, determinants and integrals as they enter the argument. Start with the [one-page explanation](one-page.md) if you want the whole route before working the examples.
 
+AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation.
+
 ## Contents
 
 1. [Understand the line](#1-understand-the-line)

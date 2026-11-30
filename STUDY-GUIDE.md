@@ -4,6 +4,8 @@
 
 Start with the grid and the prime-power example. A calculator is enough for the first pass. You can follow the main argument before you learn the advanced tools it uses.
 
+AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation.
+
 ## Choose a reading path
 
 ### Follow the idea
