@@ -33,7 +33,7 @@
 <circle cx="416" cy="142.363" r="5.4" fill="#77ccff"/>
 <circle cx="416" cy="129.628" r="5.4" fill="#77ccff"/>
 <text x="434" y="391.23" fill="#f5f7fb" font-size="17" text-anchor="start" font-weight="400">1st  ·  14.134725…</text>
-<text x="434" y="134.628" fill="#f5f7fb" font-size="17" text-anchor="start" font-weight="400">10th  ·  49.773832…</text>
+<text x="434" y="153" fill="#f5f7fb" font-size="17" text-anchor="start" font-weight="400">10th  ·  49.773832…</text>
 <text x="416" y="550" fill="#f5f7fb" font-size="18" text-anchor="middle" font-weight="400">Horizontal coordinate (real part)</text>
 <text x="416" y="82" fill="#77ccff" font-size="18" text-anchor="middle" font-weight="700">Critical line</text>
 </svg>

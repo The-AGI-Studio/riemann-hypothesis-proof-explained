@@ -171,7 +171,7 @@ def zero_chart(palette):
         elements.append(f'<circle cx="{number(x_at(.5))}" cy="{number(y_at(height))}" r="5.4" fill="{exact}"/>')
     elements.extend((
         label(x_at(.5)+18, y_at(ZERO_HEIGHTS[0])+5, "1st  ·  14.134725…", ink, 17),
-        label(x_at(.5)+18, y_at(ZERO_HEIGHTS[-1])+5, "10th  ·  49.773832…", ink, 17),
+        label(x_at(.5)+18, 153, "10th  ·  49.773832…", ink, 17),
         label(x_at(.5), 550, "Horizontal coordinate (real part)", ink, 18, "middle"),
         label(x_at(.5), 82, "Critical line", exact, 18, "middle", "700"),
     ))
@@ -198,7 +198,7 @@ def matrix_chart(palette, coefficients):
         label(60, 103, "1   Form the determinant", ink, 18, weight="700"),
         label(60, 130, "Rows (2 − T, X), (1, 3 − T) give T² − 5T + 6 − X", ink, 20),
         label(60, 201, "2   Set T to zero and multiply by the second determinant", ink, 18, weight="700"),
-        label(60, 228, "First determinant: 6 − X    Diagonal block (X, Y): XY    Scale: 5", ink, 18),
+        label(60, 228, "First determinant: 6 − X · Diagonal block (X, Y): XY · Scale: 5", ink, 18),
         label(60, 299, "3   Keep the coefficient of XY", ink, 18, weight="700"),
         label(60, 326, f"5(6 − X)XY = {xy}XY − {xxy}X²Y", exact, 22, weight="700"),
         label(42, 379, "X²Y is a different power of X. Its coefficient does not enter the answer.", muted, 17),

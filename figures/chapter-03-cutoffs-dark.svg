@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 337" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 369" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
 <title id="title">Near and far cutoffs</title>
 <desc id="description">At input 20 the weight for cutoff 10 is zero and that for cutoff 100 is four fifths.</desc>
-<rect width="830" height="337" fill="#101927"/>
+<rect width="830" height="369" fill="#101927"/>
 <text x="40" y="44" fill="#f5f7fb" font-size="25" text-anchor="start" font-weight="700">The same weight can stop at two different cutoffs</text>
 <text x="40" y="76" fill="#c4d1e3" font-size="17" text-anchor="start" font-weight="400">Toy model with a = 20. The graph starts at input 8.</text>
 <line x1="93" y1="280" x2="747" y2="280" stroke="#c4d1e3" stroke-width="1" />
 <line x1="224" y1="99" x2="224" y2="280" stroke="#42566e" stroke-width="1" stroke-dasharray="5 4"/>
 <path d="M 145.4 247 L 151.95 265.333 L 158.5 280 L 165.05 280 L 171.6 280 L 178.15 280 L 184.7 280 L 191.25 280 L 197.8 280 L 204.35 280 L 210.9 280 L 217.45 280 L 224 280 L 230.55 280 L 237.1 280 L 243.65 280 L 250.2 280 L 256.75 280 L 263.3 280 L 269.85 280 L 276.4 280 L 282.95 280 L 289.5 280 L 296.05 280 L 302.6 280 L 309.15 280 L 315.7 280 L 322.25 280 L 328.8 280 L 335.35 280 L 341.9 280 L 348.45 280 L 355 280 L 361.55 280 L 368.1 280 L 374.65 280 L 381.2 280 L 387.75 280 L 394.3 280 L 400.85 280 L 407.4 280 L 413.95 280 L 420.5 280 L 427.05 280 L 433.6 280 L 440.15 280 L 446.7 280 L 453.25 280 L 459.8 280 L 466.35 280 L 472.9 280 L 479.45 280 L 486 280 L 492.55 280 L 499.1 280 L 505.65 280 L 512.2 280 L 518.75 280 L 525.3 280 L 531.85 280 L 538.4 280 L 544.95 280 L 551.5 280 L 558.05 280 L 564.6 280 L 571.15 280 L 577.7 280 L 584.25 280 L 590.8 280 L 597.35 280 L 603.9 280 L 610.45 280 L 617 280 L 623.55 280 L 630.1 280 L 636.65 280 L 643.2 280 L 649.75 280 L 656.3 280 L 662.85 280 L 669.4 280 L 675.95 280 L 682.5 280 L 689.05 280 L 695.6 280 L 702.15 280 L 708.7 280 L 715.25 280 L 721.8 280 L 728.35 280 L 734.9 280 L 741.45 280 L 748 280" fill="none" stroke="#ffc079" stroke-width="3" stroke-linejoin="round"/>
 <path d="M 145.4 128.2 L 151.95 146.533 L 158.5 161.2 L 165.05 173.2 L 171.6 183.2 L 178.15 191.662 L 184.7 198.914 L 191.25 205.2 L 197.8 210.7 L 204.35 215.553 L 210.9 219.867 L 217.45 223.726 L 224 227.2 L 230.55 230.343 L 237.1 233.2 L 243.65 235.809 L 250.2 238.2 L 256.75 240.4 L 263.3 242.431 L 269.85 244.311 L 276.4 246.057 L 282.95 247.683 L 289.5 249.2 L 296.05 250.619 L 302.6 251.95 L 309.15 253.2 L 315.7 254.376 L 322.25 255.486 L 328.8 256.533 L 335.35 257.524 L 341.9 258.463 L 348.45 259.354 L 355 260.2 L 361.55 261.005 L 368.1 261.771 L 374.65 262.502 L 381.2 263.2 L 387.75 263.867 L 394.3 264.504 L 400.85 265.115 L 407.4 265.7 L 413.95 266.261 L 420.5 266.8 L 427.05 267.318 L 433.6 267.815 L 440.15 268.294 L 446.7 268.756 L 453.25 269.2 L 459.8 269.629 L 466.35 270.042 L 472.9 270.441 L 479.45 270.827 L 486 271.2 L 492.55 271.561 L 499.1 271.91 L 505.65 272.248 L 512.2 272.575 L 518.75 272.892 L 525.3 273.2 L 531.85 273.499 L 538.4 273.788 L 544.95 274.07 L 551.5 274.343 L 558.05 274.608 L 564.6 274.867 L 571.15 275.118 L 577.7 275.362 L 584.25 275.6 L 590.8 275.832 L 597.35 276.057 L 603.9 276.277 L 610.45 276.491 L 617 276.7 L 623.55 276.904 L 630.1 277.102 L 636.65 277.296 L 643.2 277.486 L 649.75 277.671 L 656.3 277.851 L 662.85 278.028 L 669.4 278.2 L 675.95 278.369 L 682.5 278.533 L 689.05 278.695 L 695.6 278.852 L 702.15 279.006 L 708.7 279.157 L 715.25 279.305 L 721.8 279.45 L 728.35 279.592 L 734.9 279.731 L 741.45 279.867 L 748 280" fill="none" stroke="#77ccff" stroke-width="3" stroke-linejoin="round"/>
-<text x="247" y="260" fill="#ffc079" font-size="17" text-anchor="start" font-weight="400">near cutoff: weight 0 at 20</text>
-<text x="245" y="219" fill="#77ccff" font-size="17" text-anchor="start" font-weight="400">far cutoff: weight 0.8 at 20</text>
 <line x1="158.5" y1="279" x2="158.5" y2="287" stroke="#c4d1e3" stroke-width="1" />
 <text x="158.5" y="311" fill="#c4d1e3" font-size="16" text-anchor="middle" font-weight="400">10</text>
 <line x1="224" y1="279" x2="224" y2="287" stroke="#c4d1e3" stroke-width="1" />
@@ -18,4 +16,8 @@
 <text x="420.5" y="311" fill="#c4d1e3" font-size="16" text-anchor="middle" font-weight="400">50</text>
 <line x1="748" y1="279" x2="748" y2="287" stroke="#c4d1e3" stroke-width="1" />
 <text x="748" y="311" fill="#c4d1e3" font-size="16" text-anchor="middle" font-weight="400">100</text>
+<line x1="94" y1="339" x2="120" y2="339" stroke="#ffc079" stroke-width="3" />
+<text x="131" y="345" fill="#ffc079" font-size="17" text-anchor="start" font-weight="400">near cutoff: weight 0 at 20</text>
+<line x1="406" y1="339" x2="432" y2="339" stroke="#77ccff" stroke-width="3" />
+<text x="443" y="345" fill="#77ccff" font-size="17" text-anchor="start" font-weight="400">far cutoff: weight 0.8 at 20</text>
 </svg>

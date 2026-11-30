@@ -48,14 +48,18 @@ def cutoffs(palette):
         line(x_at(20), 99, x_at(20), 280, grid, properties='stroke-dasharray="5 4"'),
         path([(x_at(n), y_at(weight(n, 10))) for n in range(8, 101)], orange, 3),
         path([(x_at(n), y_at(weight(n, 100))) for n in range(8, 101)], accent, 3),
-        label(247, 260, "near cutoff: weight 0 at 20", orange, 17),
-        label(245, 219, "far cutoff: weight 0.8 at 20", accent, 17),
     ]
     for point in (10, 20, 50, 100):
         x = x_at(point)
         elements.extend((line(x, 279, x, 287, muted), label(x, 311, str(point), muted, position="middle")))
+    elements.extend((
+        line(94, 339, 120, 339, orange, 3),
+        label(131, 345, "near cutoff: weight 0 at 20", orange, 17),
+        line(406, 339, 432, 339, accent, 3),
+        label(443, 345, "far cutoff: weight 0.8 at 20", accent, 17),
+    ))
     return svg("Near and far cutoffs", "At input 20 the weight for cutoff 10 is zero and that for cutoff 100 is four fifths.",
-               830, 337, background, elements)
+               830, 369, background, elements)
 
 
 def panels(palette, title, description, cards, footer):
