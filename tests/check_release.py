@@ -1,5 +1,10 @@
-# Checks the pinned README opening, expected path mentions and files, fingerprints, index phrases,
-# chapter counts, and calculated outputs. It does not check rendered links or prove the mathematics.
+# Check listed path mentions and file targets only. Use a browser to check rendered links.
+"""Check pinned disclosures, listed targets, fingerprints and six local generators.
+
+The six generators use the Python standard library for the repository's local outputs.
+The historical replay has a separate procedure for downloading proof exports,
+building the Rust checker and running it on the exported data. See replay/README.md.
+"""
 
 import argparse
 from functools import cache
@@ -10,6 +15,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import tempfile
 
 
 TEST_DATA = Path(__file__).resolve().parent
@@ -18,6 +24,12 @@ INDEX = re.compile(r"\]\((chapters/[^)]+)\)\.\s+Look for “([^”]+)”")
 GAP_SECTION = re.compile(r"^## Chapter (\d+)\s*$", re.M)
 GAP_COUNT = re.compile(r'The phrase “the source” appears (\d+) times? in the chapter\.')
 PHRASE = re.compile(r"\bthe source\b", re.I)
+DISCLOSURE_PAGES = frozenset((
+    "README.md", "one-page.md", "ten-part-guide.md", "white-paper.md", "GAPS.md",
+    "SOURCES.md", "calculations/README.md", "replay/README.md", "DERIVATIONS.md",
+    "WHY-IT-MATTERS.md", "STUDY-GUIDE.md", "FIGURES.md", "OTHER-EXPLANATIONS.md",
+    "calculations/LEDGER.md",
+))
 
 
 def text(path):
@@ -87,7 +99,20 @@ def disclosures(root):
     expected = (TEST_DATA / "expected_readme_opening.txt").read_bytes()
     if not expected or not (root / "README.md").read_bytes().startswith(expected):
         raise ValueError("README.md: opening differs from the approved bytes")
-    return len(expected)
+    pages = json.loads(text(TEST_DATA / "expected_disclosures.json"))
+    if not isinstance(pages, dict) or set(pages) != DISCLOSURE_PAGES:
+        raise ValueError("expected_disclosures.json: expected all 14 named reader entry pages")
+    for page, lines in pages.items():
+        if (not isinstance(lines, list) or not lines
+                or any(not isinstance(line, str) or not line.strip()
+                       or line.splitlines() != [line] for line in lines)
+                or len(lines) != len(set(lines))):
+            raise ValueError(f"{page}: expected distinct nonempty disclosure lines")
+        actual = text(local_path(root, root, page)).splitlines()
+        for line in lines:
+            if actual.count(line) != 1:
+                raise ValueError(f"{page}: approved disclosure line missing, changed or repeated")
+    return len(pages)
 
 
 def expected_paths(root):
@@ -113,27 +138,139 @@ def expected_paths(root):
     return count
 
 
+def generated_output(root, work, script, *arguments):
+    result = subprocess.run(
+        [sys.executable, "-B", str(root / "calculations" / script), *map(str, arguments)],
+        cwd=work, env={**os.environ, "PYTHONIOENCODING": "utf-8"},
+        capture_output=True, timeout=60,
+    )
+    if result.returncode:
+        raise ValueError(f"{script} exited {result.returncode}: {result.stderr.decode(errors='replace')}")
+    return result.stdout
+
+
+def matching_output(actual, target, label):
+    if actual.replace(b"\r\n", b"\n") != target.read_bytes().replace(b"\r\n", b"\n"):
+        raise ValueError(f"{label}: output differs from {target.name}")
+
+
+def figure_outputs(root, generated, patterns):
+    expected = {path.name for pattern in patterns for path in (root / "figures").glob(pattern)}
+    actual = {path.relative_to(generated).as_posix() for path in generated.rglob("*") if path.is_file()}
+    if not expected or actual != expected:
+        raise ValueError(f"{generated.name}: figure inventory differs; "
+                         f"missing={sorted(expected - actual)}, extra={sorted(actual - expected)}")
+    for name in sorted(expected):
+        if (generated / name).read_bytes() != (root / "figures" / name).read_bytes():
+            raise ValueError(f"{generated.name}: generated figure differs from figures/{name}")
+
+
 def calculation_outputs(root):
     examples = {
         "count_subgroups.py": "field-counts.txt",
         "check_matrix.py": "matrix.txt",
         "check_local_examples.py": "local-examples.txt",
     }
-    for script, output in examples.items():
-        result = subprocess.run([sys.executable, "-B", f"calculations/{script}"], cwd=root,
-                                capture_output=True, timeout=60)
-        expected = (root / "calculations" / output).read_bytes()
-        if result.returncode:
-            raise ValueError(f"{script} exited {result.returncode}: {result.stderr.decode(errors='replace')}")
-        if result.stdout.replace(b"\r\n", b"\n") != expected.replace(b"\r\n", b"\n"):
-            raise ValueError(f"{script}: output differs from {output}")
-    return len(examples)
+    with tempfile.TemporaryDirectory(prefix="riemann-release-check-") as temporary:
+        work = Path(temporary)
+        for script, output in examples.items():
+            matching_output(generated_output(root, work, script),
+                            root / "calculations" / output, script)
+        inventory = work / "source-block-inventory.csv"
+        generated_output(root, work, "build_block_inventory.py", "--output", inventory)
+        if inventory.read_bytes() != (root / "calculations" / inventory.name).read_bytes():
+            raise ValueError(f"build_block_inventory.py: output differs from {inventory.name}")
+        bundles = (
+            ("rebuild_public_figures.py", "public-figures.txt", "public-figures",
+             ("prime-count-bound-*.svg", "first-ten-zeta-zeros-*.svg", "matrix-coefficient-steps-*.svg")),
+            ("rebuild_chapter_figures.py", "chapter-figures.txt", "chapter-figures", ("chapter-*.svg",)),
+        )
+        for script, output, directory, patterns in bundles:
+            destination = work / directory
+            matching_output(generated_output(root, work, script, "--output", destination),
+                            root / "calculations" / output, script)
+            figure_outputs(root, destination, patterns)
+    return len(examples) + 1 + len(bundles)
+
+
+def self_test():
+    def rejected(label, check):
+        try:
+            check()
+        except ValueError:
+            return
+        raise AssertionError(f"{label}: known-bad control was accepted")
+
+    global TEST_DATA
+    original_data = TEST_DATA
+    cases = 0
+    try:
+        with tempfile.TemporaryDirectory(prefix="riemann-release-controls-") as temporary:
+            root = Path(temporary)
+            TEST_DATA = root / "tests"
+            TEST_DATA.mkdir()
+            opening = "Approved README opening.\n"
+            (TEST_DATA / "expected_readme_opening.txt").write_text(opening, encoding="utf-8")
+            required = ["Approved AI assistance disclosure.", "Approved proof and review limits."]
+            pages = {page: required for page in sorted(DISCLOSURE_PAGES)}
+            fixture = TEST_DATA / "expected_disclosures.json"
+            fixture.write_text(json.dumps(pages), encoding="utf-8")
+            for page in pages:
+                target = root / page
+                target.parent.mkdir(exist_ok=True, parents=True)
+                target.write_text((opening if page == "README.md" else "")
+                                  + "\n".join(required) + "\n", encoding="utf-8")
+            directory_names.cache_clear()
+            assert disclosures(root) == 14
+            cases += 1
+            for page in pages:
+                target = root / page
+                clean = target.read_bytes()
+                for line in required:
+                    target.write_bytes(clean.replace(line.encode(), b"Changed " + line.encode(), 1))
+                    rejected(page, lambda: disclosures(root))
+                    cases += 1
+                target.write_bytes(clean)
+            incomplete = dict(pages)
+            incomplete.pop("replay/README.md")
+            fixture.write_text(json.dumps(incomplete), encoding="utf-8")
+            rejected("omitted disclosure page", lambda: disclosures(root))
+            fixture.write_text(json.dumps(pages), encoding="utf-8")
+            assert disclosures(root) == 14
+            cases += 2
+            saved = root / "output.txt"
+            saved.write_bytes(b"Expected output.\n")
+            matching_output(b"Expected output.\r\n", saved, "clean output")
+            rejected("changed saved output", lambda: matching_output(b"Different.\n", saved, "control"))
+            cases += 2
+            figures, generated = root / "figures", root / "generated"
+            figures.mkdir()
+            generated.mkdir()
+            name = "chapter-control-light.svg"
+            (figures / name).write_bytes(b"<svg>approved</svg>\n")
+            (generated / name).write_bytes((figures / name).read_bytes())
+            figure_outputs(root, generated, ("chapter-*.svg",))
+            (generated / name).write_bytes(b"<svg>altered</svg>\n")
+            rejected("changed figure", lambda: figure_outputs(root, generated, ("chapter-*.svg",)))
+            (generated / name).write_bytes((figures / name).read_bytes())
+            (generated / "unexpected.svg").write_bytes(b"<svg/>\n")
+            rejected("extra figure", lambda: figure_outputs(root, generated, ("chapter-*.svg",)))
+            cases += 3
+    finally:
+        TEST_DATA = original_data
+        directory_names.cache_clear()
+    return cases
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
-    root = parser.parse_args().root.resolve()
+    parser.add_argument("--self-test", action="store_true", help="run isolated clean and altered controls")
+    options = parser.parse_args()
+    if options.self_test:
+        print(f"PASS self-test: {self_test()}")
+        return 0
+    root = options.root.resolve()
     checks = (
         ("fingerprints", fingerprints),
         ("disclosures", disclosures),

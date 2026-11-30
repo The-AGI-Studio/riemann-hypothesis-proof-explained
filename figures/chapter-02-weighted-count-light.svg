@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 373" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Weighted count below 6</title>
+<desc id="description">The bars for 2 and 4 have zero height. The bars at 3 and 5 sum to about 0.4735.</desc>
+<rect width="830" height="373" fill="#ffffff"/>
+<text x="40" y="45" fill="#142136" font-size="28" text-anchor="start" font-weight="700">Which prime powers contribute below 6?</text>
+<text x="40" y="78" fill="#486181" font-size="17" text-anchor="start" font-weight="400">Contribution to the weighted sum</text>
+<line x1="110" y1="285" x2="740" y2="285" stroke="#486181" stroke-width="1" />
+<rect x="126" y="285.000" width="98" height="0.000" fill="#d7eaf6" stroke="#005a9c" stroke-width="2"/>
+<text x="175" y="269" fill="#142136" font-size="18" text-anchor="middle" font-weight="400">0</text>
+<text x="175" y="312" fill="#142136" font-size="19" text-anchor="middle" font-weight="650">2</text>
+<rect x="286" y="120.208" width="98" height="164.792" fill="#d7eaf6" stroke="#005a9c" stroke-width="2"/>
+<text x="335" y="104.208" fill="#142136" font-size="18" text-anchor="middle" font-weight="400">0.3662</text>
+<text x="335" y="312" fill="#142136" font-size="19" text-anchor="middle" font-weight="650">3</text>
+<rect x="446" y="285.000" width="98" height="0.000" fill="#d7eaf6" stroke="#005a9c" stroke-width="2"/>
+<text x="495" y="269" fill="#142136" font-size="18" text-anchor="middle" font-weight="400">0</text>
+<text x="495" y="312" fill="#142136" font-size="19" text-anchor="middle" font-weight="650">4</text>
+<rect x="606" y="236.717" width="98" height="48.283" fill="#d7eaf6" stroke="#005a9c" stroke-width="2"/>
+<text x="655" y="220.717" fill="#142136" font-size="18" text-anchor="middle" font-weight="400">0.1073</text>
+<text x="655" y="312" fill="#142136" font-size="19" text-anchor="middle" font-weight="650">5</text>
+<text x="425" y="348" fill="#142136" font-size="18" text-anchor="middle" font-weight="400">The cutoff is 6. Together, 3 and 5 contribute 0.4735.</text>
+</svg>

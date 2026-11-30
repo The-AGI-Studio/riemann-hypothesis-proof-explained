@@ -17,3 +17,4 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
       - run: python -B tests/check_release.py
+      - run: python -B calculations/check_figure_layout.py

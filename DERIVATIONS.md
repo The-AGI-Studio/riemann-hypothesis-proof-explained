@@ -1,5 +1,9 @@
 # Worked derivations
 
+[Home](README.md) · [All chapters](white-paper.md) · [Study guide](STUDY-GUIDE.md#trace-a-result-for-research)
+
+AI agents drafted the guide for The Million Dollar AI Studio Ltd. We did not build the Lean project. The original-source audit is partial, and no human mathematician has reviewed the explanation.
+
 Each row points to one mathematical conclusion that the chapter derives from its stated inputs. The table indexes a selection of the worked arguments. The last column locates the corresponding result in the readable Lean edition. [Cited inputs and open work](GAPS.md) lists the source results the explanation uses.
 
 | Conclusion | Where to read | Starting inputs and method | Lean result |

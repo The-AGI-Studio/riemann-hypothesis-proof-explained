@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 326" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">One sign changes a coefficient modulo 9</title>
+<desc id="description">Only the subtraction gives a coefficient divisible by nine.</desc>
+<rect width="830" height="326" fill="#101927"/>
+<text x="40" y="44" fill="#f5f7fb" font-size="26" text-anchor="start" font-weight="700">One sign changes a coefficient modulo 9</text>
+<rect x="40" y="76" width="368" height="185" rx="6" fill="#244760" stroke="#42566e"/>
+<text x="58" y="116" fill="#f5f7fb" font-size="20" text-anchor="start" font-weight="700">Subtract at the first place</text>
+<text x="58" y="166" fill="#f5f7fb" font-size="17" text-anchor="start" font-weight="400">Use 3 − 2 times the first variable</text>
+<text x="58" y="219" fill="#77ccff" font-size="20" text-anchor="start" font-weight="700">315 leaves remainder 0</text>
+<rect x="422" y="76" width="368" height="185" rx="6" fill="#244760" stroke="#42566e"/>
+<text x="440" y="116" fill="#f5f7fb" font-size="20" text-anchor="start" font-weight="700">Try addition instead</text>
+<text x="440" y="166" fill="#f5f7fb" font-size="17" text-anchor="start" font-weight="400">Use 3 + 2 times the first variable</text>
+<text x="440" y="219" fill="#77ccff" font-size="20" text-anchor="start" font-weight="700">447 leaves remainder 6</text>
+<text x="42" y="300" fill="#c4d1e3" font-size="17" text-anchor="start" font-weight="400">In both products, read the coefficient using each of the two variables once.</text>
+</svg>
