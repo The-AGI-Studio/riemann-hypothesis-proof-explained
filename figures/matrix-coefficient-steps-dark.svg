@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 410" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">The small Chapter 6 determinant calculation</title>
+<desc id="description">Expanding and multiplying the two determinants gives coefficient 30 on XY and minus 5 on X squared Y.</desc>
+<rect width="830" height="410" fill="#101927"/>
+<text x="40" y="44" fill="#f5f7fb" font-size="27" text-anchor="start" font-weight="700">How two determinants give a coefficient</text>
+<rect x="40" y="76" width="750" height="72" rx="6" fill="#244760" stroke="#42566e"/>
+<rect x="40" y="174" width="750" height="72" rx="6" fill="#244760" stroke="#42566e"/>
+<rect x="40" y="272" width="750" height="72" rx="6" fill="#244760" stroke="#42566e"/>
+<text x="60" y="103" fill="#f5f7fb" font-size="18" text-anchor="start" font-weight="700">1   Form the determinant</text>
+<text x="60" y="130" fill="#f5f7fb" font-size="20" text-anchor="start" font-weight="400">Rows (2 − T, X), (1, 3 − T) give T² − 5T + 6 − X</text>
+<text x="60" y="201" fill="#f5f7fb" font-size="18" text-anchor="start" font-weight="700">2   Set T to zero and multiply by the second determinant</text>
+<text x="60" y="228" fill="#f5f7fb" font-size="18" text-anchor="start" font-weight="400">First determinant: 6 − X    Diagonal block (X, Y): XY    Scale: 5</text>
+<text x="60" y="299" fill="#f5f7fb" font-size="18" text-anchor="start" font-weight="700">3   Keep the coefficient of XY</text>
+<text x="60" y="326" fill="#77ccff" font-size="22" text-anchor="start" font-weight="700">5(6 − X)XY = 30XY − 5X²Y</text>
+<text x="42" y="379" fill="#c4d1e3" font-size="17" text-anchor="start" font-weight="400">X²Y is a different power of X. Its coefficient does not enter the answer.</text>
+</svg>

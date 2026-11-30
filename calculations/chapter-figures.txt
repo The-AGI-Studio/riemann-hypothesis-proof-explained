@@ -1,0 +1,9 @@
+Chapter 2: nonzero at 3 and 5; weighted total 0.47349996.
+Chapter 3: at input 20, near weight 0 and far weight 4/5.
+Chapter 4: 374400 invertible matrices; subgroup indices 26 and 650.
+Chapter 5: (3, 5, 7, 11) becomes (3, 5, 0, 0); trace 8.
+Chapter 6: period matrices (((4, 14), (0, 4)), ((609, -28), (0, 609)))
+Chapter 6: two-place coefficients 315 and 447; remainders 0 and 6.
+Chapter 7: crossing at 3/2; upper bound at R=2 is 25, below 28.
+Chapter 8: model integral is 10 at 7/10 and 1 at 8/5.
+Nine chapter figures rebuilt in light and dark. All finite inputs match.

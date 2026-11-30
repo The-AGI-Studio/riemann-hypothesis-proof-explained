@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 326" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Two matrix products and the same divisor</title>
+<desc id="description">The first matrix is congruent to 25 times identity modulo seven. The remainder in the second is divisible by seven.</desc>
+<rect width="830" height="326" fill="#ffffff"/>
+<text x="40" y="44" fill="#142136" font-size="26" text-anchor="start" font-weight="700">Two matrix products and the same divisor</text>
+<rect x="40" y="76" width="368" height="185" rx="6" fill="#d7eaf6" stroke="#cbd8e9"/>
+<text x="58" y="116" fill="#142136" font-size="20" text-anchor="start" font-weight="700">After the basis change</text>
+<text x="58" y="166" fill="#142136" font-size="17" text-anchor="start" font-weight="400">Matrix rows (4, 14), (0, 4)</text>
+<text x="58" y="219" fill="#005a9c" font-size="20" text-anchor="start" font-weight="700">Equals 25I modulo 7</text>
+<rect x="422" y="76" width="368" height="185" rx="6" fill="#d7eaf6" stroke="#cbd8e9"/>
+<text x="440" y="116" fill="#142136" font-size="20" text-anchor="start" font-weight="700">After the second product</text>
+<text x="440" y="166" fill="#142136" font-size="17" text-anchor="start" font-weight="400">Remainder (609, −28), (0, 609)</text>
+<text x="440" y="219" fill="#005a9c" font-size="20" text-anchor="start" font-weight="700">Every entry divisible by 7</text>
+<text x="42" y="300" fill="#486181" font-size="17" text-anchor="start" font-weight="400">The second panel subtracts the product from 625I before testing divisibility.</text>
+</svg>

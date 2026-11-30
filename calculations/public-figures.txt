@@ -1,0 +1,10 @@
+x=2657  primes=384  li=399.596817  error=-15.596817  band radius=16.171676
+x=3000  primes=430  li=442.759203  error=-12.759203  band radius=17.448427
+x=3200  primes=452  li=467.638103  error=-15.638103  band radius=18.165921
+Band at 3000: sqrt(x)=54.772256; ln(x)=8.006368; divisor 8*pi=25.132741.
+Controls: x=2656 rejected; half-width band fails at x=3000.
+First ten tabulated zero heights: 14.134725142, 21.022039639, 25.010857580, 30.424876126, 32.935061588, 37.586178159, 40.918719012, 43.327073281, 48.005150881, 49.773832478
+Robin n=5041: divisor sum 5113, bound 19241.087347
+Lagarias n=6: harmonic sum 49/20, divisor sum 12, bound 12.834179
+Study examples: 49/36; weighted count 0.47349996; reflection (3/5, -2); area <= 4.
+Matrix example: 5(6-X)XY = 30XY - 5X^2Y; coefficient of XY = 30.

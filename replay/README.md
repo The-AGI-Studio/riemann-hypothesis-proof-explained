@@ -1,5 +1,9 @@
 # Replay the compact formal proof
 
+[Home](../README.md) · [Published verification records](../SOURCES.md#who-checked-the-proof) · [Receipt and logs](#evidence-from-this-run)
+
+Start with the [public receipt](receipt.json) and [checker output](logs/proof-comparison.stdout.txt) if you want to inspect the recorded result. To repeat the run, follow the [historical reproduction procedure](#run-the-same-check), which includes the original fixture error and its repair.
+
 We ran one independent checker in a standard two-thread CPU Google Colab notebook on 28 November 2026 Toronto time (29 November UTC). We downloaded Andrew Sutherland’s published compressed compact proof export and matching challenge, checked their compressed and decoded hashes, and supplied the decoded data to `con-ron` at commit `3f22699b8fd370f97fa9a784f7df7c5decf8e100`. The checker ran in verified comparison mode and exited **0**, accepting all five challenge statements. The source of the compact release is `72fead102f663d5c7a407964a13dc0cf9d977207`. [Published files and checks](https://math.mit.edu/~drew/shortgrh/) · [Pinned checker](https://github.com/leanprover/con-ron/tree/3f22699b8fd370f97fa9a784f7df7c5decf8e100)
 
 ```lean
@@ -8,7 +12,7 @@ theorem riemannHypothesis : RiemannHypothesis := New.zeta_zeros_on_line New.grh
 
 Mathlib’s proposition says every nontrivial zero of the Riemann zeta function has real part one half. The definition excludes the negative even integers and the pole at 1. The dependency audit followed the theorem’s statement and proof term and found exactly `Classical.choice`, `Quot.sound` and `propext`. A small matching challenge passed. Changing its statement to a different well-formed type made the same checker reject it with exit **1**. [Theorem](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/Main.lean#L4) · [Mathlib definition](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/LSeries/RiemannZeta.lean#L182-L186) · [Clean control](logs/control-valid.stdout.txt) · [Changed-statement control](logs/control-invalid.stderr.txt)
 
-This replay checks Alpöge’s existing formal proof. It relies on the checker applying Lean’s rules correctly and on Mathlib’s definitions expressing the intended mathematics. We did not build or run the upstream Lean project, regenerate the export or replay the original long edition. The prose explanation follows the readable rewrite. No human mathematician has reviewed this explanation.
+This replay checks the published export of the compact rewrite of Alpöge’s formal proof. It does not check the readable rewrite, a separate edition at the same source commit. It relies on the checker applying Lean’s rules correctly and on Mathlib’s definitions expressing the intended mathematics. We did not build or run the upstream Lean project, regenerate the export or replay the original long edition. The prose explanation follows the readable rewrite. No human mathematician has reviewed this explanation.
 
 ## Run the same check
 

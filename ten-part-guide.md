@@ -1,12 +1,27 @@
-# How the proof puts Riemann’s zeros on one line
+# The Riemann Hypothesis in ten steps
 
-*Ten-part worked guide*
+[Home](README.md) · [Study guide](STUDY-GUIDE.md) · [All chapters](white-paper.md)
+
+The proof starts with a question about zeros, answers a question about primes, then returns to the zeros. Basic algebra is enough to begin. Later sections introduce vectors, determinants and integrals as they enter the argument. Start with the [one-page explanation](one-page.md) if you want the whole route before working the examples.
+
+## Contents
+
+1. [Understand the line](#1-understand-the-line)
+2. [Count powers of primes with weights](#2-count-powers-of-primes-with-weights)
+3. [Build the count into the construction](#3-build-the-count-into-the-construction)
+4. [Get forms that are short after lifting](#4-get-forms-that-are-short-after-lifting)
+5. [Reach almost all the directions](#5-reach-almost-all-the-directions)
+6. [Fill the last gap and use a determinant](#6-fill-the-last-gap-and-use-a-determinant)
+7. [Compare the bounds on one family](#7-compare-the-bounds-on-one-family)
+8. [Get the small upper bound at every large cutoff](#8-get-the-small-upper-bound-at-every-large-cutoff)
+9. [Turn the upper bound into nonvanishing](#9-turn-the-upper-bound-into-nonvanishing)
+10. [Check the claim and the explanation separately](#10-check-the-claim-and-the-explanation-separately)
+
+## About this explanation
 
 AI agents drafted this explanation for The Million Dollar AI Studio Ltd. Independent AI reviewers checked earlier drafts. No human mathematician has reviewed it. We ran one proof checker on the published compact export and its matching challenge in a CPU Colab notebook. We did not build the Lean project, regenerate its export or replay the original long edition. [Compact replay and evidence](replay/README.md) The deep inputs to the three central estimates are used by citation.
 
 Levent Alpöge released the proof he developed with Claude on 20 November 2026. The Lean Focused Research Organization and the Mathlib Initiative confirmed the Riemann Hypothesis result in Lean, a language for writing proofs a computer can check. Andrew Sutherland reports compilation, kernel replay and acceptance by multiple proof checkers for all five main theorems. Michael Rubinstein separately records compilation, module replay and acceptance by the independent checker nanoda. Their axiom reports list only Lean’s three standard axioms: `propext`, `Classical.choice` and `Quot.sound`. The checks depend on the programs applying the rules of logic correctly and on the library definitions expressing the intended mathematics. Sutherland also reports that one compiled file came out in two versions that differ only in the name of one bound variable, and that the saved proof files match exactly. We compared theorem statements and recomputed selected examples. In the separate compact replay, the checker accepted all five statements. [Compact replay and evidence](replay/README.md) · [Alpöge’s announcement](https://alpo.ge/remark.pdf#page=1) · [Joint verification statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) · [Sutherland’s checks](https://math.mit.edu/~drew/grh/) · [Rubinstein’s verification record](https://mrubinst.github.io/grh-lean-verification/) · [What the checks rely on](chapters/09-verification-and-open-work.md)
-
-The proof starts with a question about zeros, answers a question about primes, and then returns to the zeros. Follow the calculations in that order. The [one-page explanation](one-page.md) gives the outline. The [chaptered explanation](white-paper.md) supplies the longer derivations and names the parts still awaiting a full explanation.
 
 The full original archive could not be downloaded. The public repository lists its 175,187 Lean files. We compared the five final statements across editions and read a small portion of the original files. In each part, **Not yet understood** names what this explanation still leaves on citation. It does not identify a gap in the checked Lean proof.
 

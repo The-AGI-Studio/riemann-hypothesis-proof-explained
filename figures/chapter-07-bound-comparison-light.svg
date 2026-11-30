@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 373" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Compare the two bounds</title>
+<desc id="description">A falling upper bound crosses the horizontal lower bound at R equals one and a half.</desc>
+<rect width="830" height="373" fill="#ffffff"/>
+<text x="40" y="45" fill="#142136" font-size="27" text-anchor="start" font-weight="700">When can the upper and lower bounds agree?</text>
+<path d="M 113 115 L 467 214 L 113 214 Z" fill="#d7eaf6" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="113" y1="214" x2="703" y2="214" stroke="#005a9c" stroke-width="3" />
+<line x1="113" y1="115" x2="703" y2="280" stroke="#8b4216" stroke-width="3" />
+<line x1="467" y1="280" x2="467" y2="214" stroke="#cbd8e9" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="487" y="201" fill="#005a9c" font-size="18" text-anchor="start" font-weight="400">lower bound = 28</text>
+<text x="133" y="102" fill="#8b4216" font-size="18" text-anchor="start" font-weight="400">upper bound = 37 − 6R</text>
+<text x="467" y="313" fill="#142136" font-size="18" text-anchor="middle" font-weight="700">R = 1.5</text>
+<text x="114" y="313" fill="#486181" font-size="16" text-anchor="middle" font-weight="400">R = 0</text>
+<text x="695" y="313" fill="#486181" font-size="16" text-anchor="middle" font-weight="400">R = 2.5</text>
+<text x="42" y="347" fill="#486181" font-size="17" text-anchor="start" font-weight="400">The shaded triangle is where both bounds can hold in this example.</text>
+</svg>

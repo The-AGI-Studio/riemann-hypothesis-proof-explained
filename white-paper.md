@@ -1,6 +1,10 @@
-# How the proof puts Riemann’s zeros on one line
+# The Riemann Hypothesis proof, chapter by chapter
 
-*Chaptered explanation*
+[Home](README.md) · [One-page explanation](one-page.md) · [Study guide](STUDY-GUIDE.md) · [Chapter figures](FIGURES.md)
+
+For the shape of the argument, read Chapters 1–3 and 7–8 in order, then return to Chapters 4–6 for the three estimates. To check a single result, use the [worked-derivations index](DERIVATIONS.md) or the [pinned source editions](SOURCES.md#formal-statements-and-editions).
+
+## About this explanation
 
 AI agents drafted this explanation for The Million Dollar AI Studio Ltd. Independent AI reviewers checked earlier drafts. No human mathematician has reviewed it. We ran one proof checker on the published compact export and its matching challenge in a CPU Colab notebook. We did not build the Lean project, regenerate its export or replay the original long edition. [Compact replay and evidence](replay/README.md)
 
@@ -8,7 +12,9 @@ On 20 November 2026, Levent Alpöge released an argument in Lean, a language in 
 
 We follow the shorter, readable Lean edition. We compared the five final statements across editions and recomputed selected examples. The published checks above cover more than our replay of the compact export. The 66 groups of cited inputs include the deep results used for the three central estimates. The original source inventory lists every Lean path. We have read only a small portion of those files. [Cited inputs and coverage](GAPS.md)
 
-A weighted count of prime powers is the bridge between primes and the zeros of zeta. Chapters 1 and 2 show exactly what is being counted. The middle chapters explain the estimates, and Chapter 8 uses them to rule out a zero. You can start with the [one-page reading](one-page.md) or the [ten-part guide](ten-part-guide.md). The argument follows the readable Lean edition by Luke Sernau, colleagues at Anthropic and Claude. The [source record](SOURCES.md) includes the exact edition and compares the five final statements with the original release. [Rubinstein’s account of the rewrite](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)
+The chapters use **Not yet understood** to identify results this explanation uses by citation or places where a full prose derivation is still missing. The argument follows the readable Lean edition by Luke Sernau, colleagues at Anthropic and Claude. The [source record](SOURCES.md) includes the exact edition and compares the five final statements with the original release. [Rubinstein’s account of the rewrite](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)
+
+## Chapters
 
 1. [What was proved](chapters/01-what-was-proved.md)
 2. [How to count prime powers](chapters/02-weighted-prime-count.md)

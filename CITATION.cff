@@ -1,0 +1,13 @@
+cff-version: "1.2.0"
+message: "Cite this repository for the explanation. Include the Git commit you used and cite the formal proof separately."
+title: "The Riemann Hypothesis, explained"
+authors:
+  - name: "The Million Dollar AI Studio Ltd."
+repository-code: "https://github.com/The-AGI-Studio/riemann-hypothesis-proof-explained"
+preferred-citation:
+  type: report
+  title: "The Riemann Hypothesis, explained"
+  authors:
+    - name: "The Million Dollar AI Studio Ltd."
+  year: 2026
+  url: "https://github.com/The-AGI-Studio/riemann-hypothesis-proof-explained"

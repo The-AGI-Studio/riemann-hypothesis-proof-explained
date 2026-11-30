@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 326" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Checking the statement and checking the proof</title>
+<desc id="description">First compare the theorem that was proved with the agreed target, then check the formal deductions.</desc>
+<rect width="830" height="326" fill="#101927"/>
+<text x="40" y="44" fill="#f5f7fb" font-size="26" text-anchor="start" font-weight="700">Checking the statement and checking the proof</text>
+<rect x="40" y="76" width="368" height="185" rx="6" fill="#244760" stroke="#42566e"/>
+<text x="58" y="116" fill="#f5f7fb" font-size="20" text-anchor="start" font-weight="700">1   Compare the statements</text>
+<text x="58" y="166" fill="#f5f7fb" font-size="17" text-anchor="start" font-weight="400">Does the proved theorem match</text>
+<text x="58" y="219" fill="#77ccff" font-size="20" text-anchor="start" font-weight="700">the vetted target?</text>
+<rect x="422" y="76" width="368" height="185" rx="6" fill="#244760" stroke="#42566e"/>
+<text x="440" y="116" fill="#f5f7fb" font-size="20" text-anchor="start" font-weight="700">2   Check the deductions</text>
+<text x="440" y="166" fill="#f5f7fb" font-size="17" text-anchor="start" font-weight="400">Do the exported steps establish</text>
+<text x="440" y="219" fill="#77ccff" font-size="20" text-anchor="start" font-weight="700">that theorem in Lean?</text>
+<text x="42" y="300" fill="#c4d1e3" font-size="17" text-anchor="start" font-weight="400">A proof that 8 is even does not match a theorem about every multiple of 4.</text>
+</svg>

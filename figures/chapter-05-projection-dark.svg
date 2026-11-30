@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 326" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">A projection keeps two of four directions</title>
+<desc id="description">A diagonal operator has entries 3, 5, 7 and 11. Projection keeps the first two, so the restricted trace is 8.</desc>
+<rect width="830" height="326" fill="#101927"/>
+<text x="40" y="44" fill="#f5f7fb" font-size="26" text-anchor="start" font-weight="700">A projection keeps two of four directions</text>
+<rect x="40" y="76" width="368" height="185" rx="6" fill="#244760" stroke="#42566e"/>
+<text x="58" y="116" fill="#f5f7fb" font-size="20" text-anchor="start" font-weight="700">Before the projection</text>
+<text x="58" y="166" fill="#f5f7fb" font-size="17" text-anchor="start" font-weight="400">Diagonal entries: 3, 5, 7, 11</text>
+<text x="58" y="219" fill="#77ccff" font-size="20" text-anchor="start" font-weight="700">Four directions</text>
+<rect x="422" y="76" width="368" height="185" rx="6" fill="#244760" stroke="#42566e"/>
+<text x="440" y="116" fill="#f5f7fb" font-size="20" text-anchor="start" font-weight="700">After the projection</text>
+<text x="440" y="166" fill="#f5f7fb" font-size="17" text-anchor="start" font-weight="400">Diagonal entries: 3, 5, 0, 0</text>
+<text x="440" y="219" fill="#77ccff" font-size="20" text-anchor="start" font-weight="700">Restricted trace: 8</text>
+<text x="42" y="300" fill="#c4d1e3" font-size="17" text-anchor="start" font-weight="400">A trace adds diagonal entries. The two discarded directions contribute zero.</text>
+</svg>
