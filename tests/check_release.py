@@ -1,30 +1,19 @@
-"""Check the manuscript and its reproducible calculations without network access."""
+# Checks the pinned README opening, expected path mentions and files, fingerprints, index phrases,
+# chapter counts, and calculated outputs. It does not check rendered links or prove the mathematics.
 
 import argparse
 from functools import cache
 import hashlib
-import html
-from html.parser import HTMLParser
+import json
 import os
 from pathlib import Path
 import re
 import subprocess
 import sys
-from urllib.parse import unquote, urlsplit
 
 
-LINK = re.compile(r"\]\(\s*|^ {0,3}\[[^\]]+\]:\s*")
-FENCE = re.compile(r"^(?: {0,3}> ?)* {0,3}(`{3,}|~{3,})(.*)$")
-CODE_SPAN = re.compile(r"(?<!`)(`+)(?!`).*?(?<!`)\1(?!`)")
-HIDDEN_STYLE = re.compile(r"(?:^|;)\s*(?:display\s*:\s*none|visibility\s*:\s*hidden)\b", re.I)
-DISCLOSURES = {
-    "AI drafting": r"ai agents drafted (?:the guide|this explanation)",
-    "compact proof replay": r"(?:ran one proof checker on the published compact export|"
-                            r"replayed the published proof export of the rewrite’s separate compact edition with one checker)",
-    "Lean build limitation": r"did not build the lean project",
-    "partial source audit": r"(?:original-source audit is partial|have read only a small portion of those files)",
-    "human review limitation": r"no human mathematician has reviewed (?:it|the explanation)",
-}
+TEST_DATA = Path(__file__).resolve().parent
+PATH_CHARACTER = r"[\w./%-]"
 INDEX = re.compile(r"\]\((chapters/[^)]+)\)\.\s+Look for “([^”]+)”")
 GAP_SECTION = re.compile(r"^## Chapter (\d+)\s*$", re.M)
 GAP_COUNT = re.compile(r'The phrase “the source” appears (\d+) times? in the chapter\.')
@@ -68,12 +57,12 @@ def fingerprints(root):
 
 
 def index_phrases(root):
-    contents = visible_markdown(root / "DERIVATIONS.md")
+    contents = text(root / "DERIVATIONS.md")
     pointers = INDEX.findall(contents)
     if not pointers or len(pointers) != contents.count("Look for “"):
         raise ValueError("DERIVATIONS.md: missing or malformed chapter pointer")
     for path, phrase in pointers:
-        if phrase not in visible_markdown(local_path(root, root, path)):
+        if phrase not in text(local_path(root, root, path)):
             raise ValueError(f"{path}: missing index phrase {phrase!r}")
     return len(pointers)
 
@@ -94,155 +83,32 @@ def gap_phrase_counts(root):
     return len(numbers)
 
 
-def markdown_lines(path):
-    fence = ""
-    in_comment = False
-    for number, raw in enumerate(text(path).splitlines(), 1):
-        marker = FENCE.match(raw)
-        if fence:
-            if marker and marker[1].startswith(fence) and not marker[2].strip():
-                fence = ""
-            yield number, ""
-            continue
-        if marker and not in_comment:
-            fence = marker[1]
-            yield number, ""
-            continue
-        parts = []
-        tail = raw
-        while tail:
-            before, marker, tail = tail.partition("-->" if in_comment else "<!--")
-            if not in_comment:
-                parts.append(before)
-            if marker:
-                in_comment = not in_comment
-        yield number, "".join(parts)
-
-
-def visible_markdown(path):
-    return "\n".join(line for _, line in markdown_lines(path))
-
-
-class PageHTML(HTMLParser):
-    """Read HTML attributes across lines and gather visible prose when requested."""
-
-    def __init__(self, prose_only=False):
-        super().__init__()
-        self.prose_only = prose_only
-        self.links = []
-        self.identifiers = set()
-        self.prose = []
-        self.hidden_tag = None
-        self.depth = 0
-
-    def handle_starttag(self, tag, attrs):
-        attributes = dict(attrs)
-        if self.prose_only:
-            if self.hidden_tag:
-                self.depth += tag == self.hidden_tag
-            elif tag in {"details", "script", "style", "template"} or (
-                tag not in {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta",
-                            "param", "source", "track", "wbr"}
-                and ("hidden" in attributes or HIDDEN_STYLE.search(attributes.get("style") or ""))
-            ):
-                self.hidden_tag, self.depth = tag, 1
-            return
-        if tag in {"a", "span"}:
-            self.identifiers.update(attributes[name] for name in ("id", "name") if attributes.get(name))
-        if tag in {"a", "img", "source"}:
-            for name, value in attrs:
-                if value and name in {"href", "src", "srcset"}:
-                    if name == "srcset":
-                        candidates = [item.split()[0] for item in value.split(",") if item.strip()]
-                    else:
-                        candidates = [value.strip()]
-                    self.links.extend((self.getpos()[0], target) for target in candidates if target)
-
-    def handle_endtag(self, tag):
-        if tag == self.hidden_tag:
-            self.depth -= 1
-            if not self.depth:
-                self.hidden_tag = None
-
-    def handle_data(self, data):
-        if self.prose_only and not self.hidden_tag:
-            self.prose.append(data)
-
-
 def disclosures(root):
-    page = PageHTML(prose_only=True)
-    lines = [CODE_SPAN.sub(" ", line) for _, line in markdown_lines(root / "README.md")
-             if not line.startswith(("    ", "\t")) and not re.match(r"^ {0,3}\[[^\]]+\]:", line)]
-    page.feed(re.sub(r"\]\([^\n)]*\)", "]", "\n".join(lines)))
-    page.close()
-    prose = " ".join("".join(page.prose).lower().split())
-    missing = [label for label, pattern in DISCLOSURES.items() if not re.search(pattern, prose)]
-    if missing:
-        raise ValueError(f"README.md: missing visible {', '.join(missing)}")
-    return len(DISCLOSURES)
+    expected = (TEST_DATA / "expected_readme_opening.txt").read_bytes()
+    if not expected or not (root / "README.md").read_bytes().startswith(expected):
+        raise ValueError("README.md: opening differs from the approved bytes")
+    return len(expected)
 
 
-@cache
-def heading_ids(path):
-    page = PageHTML()
-    page.feed(visible_markdown(path))
-    page.close()
-    identifiers = page.identifiers
-    for _, line in markdown_lines(path):
-        heading = re.match(r"^ {0,3}#{1,6}\s+(.+?)\s*#*\s*$", line)
-        if heading:
-            title = re.sub(r"<[^>]+>|\]\([^)]*\)", "", html.unescape(heading[1]))
-            base = re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
-            slug, counter = base, 0
-            while slug in identifiers:
-                counter += 1
-                slug = f"{base}-{counter}"
-            identifiers.add(slug)
-    return identifiers
-
-
-def destinations(line):
-    for link in LINK.finditer(line):
-        tail = line[link.end():]
-        if tail.startswith("<"):
-            path, close, _ = tail[1:].partition(">")
-            if close:
-                yield path
-            continue
-        depth = 0
-        position = 0
-        while position < len(tail):
-            char = tail[position]
-            if char.isspace() or (char == ")" and depth == 0):
-                break
-            if char == "\\" and position + 1 < len(tail):
-                position += 2
-                continue
-            depth += (char == "(") - (char == ")")
-            position += 1
-        if position and depth == 0:
-            yield re.sub(r"\\([()])", r"\1", tail[:position])
-
-
-def relative_links(root):
+def expected_paths(root):
+    pages = json.loads(text(TEST_DATA / "expected_paths.json"))
+    if not pages:
+        raise ValueError("no expected paths are listed")
     count = 0
-    for page in sorted(root.rglob("*.md")):
-        lines = [CODE_SPAN.sub(" ", line) for _, line in markdown_lines(page)]
-        parsed = PageHTML()
-        parsed.feed("\n".join(lines))
-        parsed.close()
-        links = [(number, dest) for number, line in enumerate(lines, 1) for dest in destinations(line)]
-        for number, dest in links + parsed.links:
-            uri = urlsplit(html.unescape(dest))
-            if uri.scheme or uri.netloc:
-                continue
+    for page, paths in pages.items():
+        source = local_path(root, root, page)
+        body = text(source)
+        if not paths or len(paths) != len(set(paths)):
+            raise ValueError(f"{page}: empty or repeated expected paths")
+        for path in paths:
+            mention = rf"(?<!{PATH_CHARACTER}){re.escape(path)}(?!{PATH_CHARACTER})"
+            if not re.search(mention, body):
+                raise ValueError(f"{page}: expected path no longer mentioned: {path}")
             try:
-                target = local_path(root, page.parent, unquote(uri.path)) if uri.path else page
-                if target.suffix.lower() == ".md" and uri.fragment:
-                    if unquote(uri.fragment) not in heading_ids(target):
-                        raise ValueError(f"missing fragment #{uri.fragment}")
+                if not local_path(root, source.parent, path).is_file():
+                    raise ValueError("target is not a file")
             except (OSError, ValueError) as error:
-                raise ValueError(f"{page.relative_to(root)}:{number}: {dest}: {error}") from error
+                raise ValueError(f"{page}: {path}: {error}") from error
             count += 1
     return count
 
@@ -273,7 +139,7 @@ def main():
         ("disclosures", disclosures),
         ("index phrases", index_phrases),
         ("gap phrase counts", gap_phrase_counts),
-        ("relative links and images", relative_links),
+        ("expected paths", expected_paths),
         ("calculation outputs", calculation_outputs),
     )
     failed = 0

@@ -1,0 +1,302 @@
+{
+  "DERIVATIONS.md": [
+    "GAPS.md",
+    "chapters/03-building-the-construction.md",
+    "chapters/04-short-forms-part-02.md",
+    "chapters/04-short-forms-part-03.md",
+    "chapters/04-short-forms-part-05.md",
+    "chapters/05-independent-directions-part-04.md",
+    "chapters/05-independent-directions-part-05.md",
+    "chapters/05-independent-directions.md",
+    "chapters/06-determinant-lower-bound-part-02.md",
+    "chapters/06-determinant-lower-bound-part-03.md",
+    "chapters/06-determinant-lower-bound-part-04.md",
+    "chapters/06-determinant-lower-bound-part-09.md",
+    "chapters/06-determinant-lower-bound-part-10.md",
+    "chapters/06-determinant-lower-bound-part-12.md",
+    "chapters/06-determinant-lower-bound.md",
+    "chapters/07-combining-the-estimates.md",
+    "chapters/08-ruling-out-off-line-zeros.md"
+  ],
+  "GAPS.md": [
+    "chapters/01-what-was-proved.md",
+    "chapters/02-weighted-prime-count.md",
+    "chapters/03-building-the-construction.md",
+    "chapters/04-short-forms.md",
+    "chapters/05-independent-directions.md",
+    "chapters/06-determinant-lower-bound-part-02.md",
+    "chapters/06-determinant-lower-bound-part-03.md",
+    "chapters/06-determinant-lower-bound-part-04.md",
+    "chapters/06-determinant-lower-bound.md",
+    "chapters/07-combining-the-estimates.md",
+    "chapters/08-ruling-out-off-line-zeros.md",
+    "chapters/09-verification-and-open-work.md",
+    "replay/README.md"
+  ],
+  "LICENSE.md": [
+    "LICENSES/CC-BY-4.0.txt",
+    "LICENSES/MIT.txt"
+  ],
+  "README.md": [
+    "DERIVATIONS.md",
+    "GAPS.md",
+    "one-page.md",
+    "replay/README.md",
+    "ten-part-guide.md",
+    "white-paper.md"
+  ],
+  "SOURCES.md": [
+    "GAPS.md",
+    "chapters/02-weighted-prime-count.md",
+    "chapters/03-building-the-construction.md",
+    "chapters/04-short-forms.md",
+    "chapters/05-independent-directions.md",
+    "chapters/06-determinant-lower-bound.md",
+    "chapters/07-combining-the-estimates.md",
+    "chapters/08-ruling-out-off-line-zeros.md",
+    "replay/README.md"
+  ],
+  "calculations/README.md": [
+    "../GAPS.md",
+    "../chapters/04-short-forms.md",
+    "../chapters/06-determinant-lower-bound.md",
+    "../figures/matrix-multiplier.png",
+    "../replay/README.md",
+    "field-counts.txt",
+    "local-examples.txt",
+    "matrix.txt"
+  ],
+  "chapters/01-what-was-proved.md": [
+    "../SOURCES.md",
+    "../figures/critical-line-reflection.png",
+    "../white-paper.md",
+    "02-weighted-prime-count.md"
+  ],
+  "chapters/02-weighted-prime-count.md": [
+    "../figures/weighted-prime-count.png",
+    "../white-paper.md",
+    "01-what-was-proved.md",
+    "03-building-the-construction.md",
+    "08-ruling-out-off-line-zeros.md"
+  ],
+  "chapters/03-building-the-construction.md": [
+    "../white-paper.md",
+    "02-weighted-prime-count.md",
+    "04-short-forms.md"
+  ],
+  "chapters/04-short-forms-part-02.md": [
+    "../calculations/field-counts.txt",
+    "04-short-forms-part-03.md",
+    "04-short-forms.md"
+  ],
+  "chapters/04-short-forms-part-03.md": [
+    "04-short-forms-part-02.md",
+    "04-short-forms-part-04.md",
+    "04-short-forms.md"
+  ],
+  "chapters/04-short-forms-part-04.md": [
+    "04-short-forms-part-03.md",
+    "04-short-forms-part-05.md",
+    "04-short-forms.md"
+  ],
+  "chapters/04-short-forms-part-05.md": [
+    "../figures/level-prime-row-column.png",
+    "04-short-forms-part-04.md",
+    "04-short-forms-part-06.md",
+    "04-short-forms.md"
+  ],
+  "chapters/04-short-forms-part-06.md": [
+    "../GAPS.md",
+    "04-short-forms-part-05.md",
+    "04-short-forms.md",
+    "05-independent-directions.md"
+  ],
+  "chapters/04-short-forms.md": [
+    "../figures/lattice-index.png",
+    "../white-paper.md",
+    "03-building-the-construction.md",
+    "04-short-forms-part-02.md",
+    "04-short-forms-part-03.md",
+    "04-short-forms-part-04.md",
+    "04-short-forms-part-05.md",
+    "04-short-forms-part-06.md",
+    "05-independent-directions.md"
+  ],
+  "chapters/05-independent-directions-part-02.md": [
+    "05-independent-directions-part-03.md",
+    "05-independent-directions.md"
+  ],
+  "chapters/05-independent-directions-part-03.md": [
+    "05-independent-directions-part-02.md",
+    "05-independent-directions-part-04.md",
+    "05-independent-directions.md"
+  ],
+  "chapters/05-independent-directions-part-04.md": [
+    "05-independent-directions-part-03.md",
+    "05-independent-directions-part-05.md",
+    "05-independent-directions.md"
+  ],
+  "chapters/05-independent-directions-part-05.md": [
+    "05-independent-directions-part-04.md",
+    "05-independent-directions.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/05-independent-directions.md": [
+    "../white-paper.md",
+    "04-short-forms.md",
+    "05-independent-directions-part-02.md",
+    "05-independent-directions-part-03.md",
+    "05-independent-directions-part-04.md",
+    "05-independent-directions-part-05.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-02.md": [
+    "06-determinant-lower-bound-part-03.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-03.md": [
+    "06-determinant-lower-bound-part-02.md",
+    "06-determinant-lower-bound-part-04.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-04.md": [
+    "06-determinant-lower-bound-part-03.md",
+    "06-determinant-lower-bound-part-05.md",
+    "06-determinant-lower-bound-part-09.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-05.md": [
+    "06-determinant-lower-bound-part-04.md",
+    "06-determinant-lower-bound-part-06.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-06.md": [
+    "06-determinant-lower-bound-part-05.md",
+    "06-determinant-lower-bound-part-07.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-07.md": [
+    "06-determinant-lower-bound-part-06.md",
+    "06-determinant-lower-bound-part-08.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-08.md": [
+    "../figures/cup-product-four-moves.png",
+    "06-determinant-lower-bound-part-07.md",
+    "06-determinant-lower-bound-part-09.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-09.md": [
+    "06-determinant-lower-bound-part-08.md",
+    "06-determinant-lower-bound-part-10.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-10.md": [
+    "06-determinant-lower-bound-part-09.md",
+    "06-determinant-lower-bound-part-11.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-11.md": [
+    "../figures/matrix-multiplier.png",
+    "06-determinant-lower-bound-part-10.md",
+    "06-determinant-lower-bound-part-12.md",
+    "06-determinant-lower-bound.md"
+  ],
+  "chapters/06-determinant-lower-bound-part-12.md": [
+    "../GAPS.md",
+    "06-determinant-lower-bound-part-11.md",
+    "06-determinant-lower-bound.md",
+    "07-combining-the-estimates.md"
+  ],
+  "chapters/06-determinant-lower-bound.md": [
+    "../white-paper.md",
+    "03-building-the-construction.md",
+    "05-independent-directions.md",
+    "06-determinant-lower-bound-part-02.md",
+    "06-determinant-lower-bound-part-03.md",
+    "06-determinant-lower-bound-part-04.md",
+    "06-determinant-lower-bound-part-05.md",
+    "06-determinant-lower-bound-part-06.md",
+    "06-determinant-lower-bound-part-07.md",
+    "06-determinant-lower-bound-part-08.md",
+    "06-determinant-lower-bound-part-09.md",
+    "06-determinant-lower-bound-part-10.md",
+    "06-determinant-lower-bound-part-11.md",
+    "06-determinant-lower-bound-part-12.md",
+    "07-combining-the-estimates.md"
+  ],
+  "chapters/07-combining-the-estimates.md": [
+    "../GAPS.md",
+    "../figures/comparing-bounds.png",
+    "../white-paper.md",
+    "06-determinant-lower-bound.md",
+    "08-ruling-out-off-line-zeros.md"
+  ],
+  "chapters/08-ruling-out-off-line-zeros.md": [
+    "../GAPS.md",
+    "../figures/theta-fold.png",
+    "../white-paper.md",
+    "07-combining-the-estimates.md",
+    "09-verification-and-open-work.md"
+  ],
+  "chapters/09-verification-and-open-work.md": [
+    "../GAPS.md",
+    "../replay/README.md",
+    "../white-paper.md",
+    "08-ruling-out-off-line-zeros.md"
+  ],
+  "one-page.md": [
+    "GAPS.md",
+    "SOURCES.md",
+    "chapters/09-verification-and-open-work.md",
+    "replay/README.md",
+    "ten-part-guide.md",
+    "white-paper.md"
+  ],
+  "replay/README.md": [
+    "../LICENSE.md",
+    "../SHA256SUMS",
+    "COLAB-CELL-SHA256SUMS.txt",
+    "COLAB-FIXTURE-REPAIR-SHA256SUMS.txt",
+    "logs/control-invalid.stderr.txt",
+    "logs/control-valid.stdout.txt",
+    "logs/proof-comparison.stderr.txt",
+    "logs/proof-comparison.stdout.txt",
+    "logs/proof-comparison.time.txt",
+    "receipt.json"
+  ],
+  "ten-part-guide.md": [
+    "GAPS.md",
+    "chapters/01-what-was-proved.md",
+    "chapters/03-building-the-construction.md",
+    "chapters/04-short-forms.md",
+    "chapters/05-independent-directions.md",
+    "chapters/06-determinant-lower-bound.md",
+    "chapters/07-combining-the-estimates.md",
+    "chapters/08-ruling-out-off-line-zeros.md",
+    "chapters/09-verification-and-open-work.md",
+    "figures/critical-line-reflection.png",
+    "figures/lattice-index.png",
+    "figures/matrix-multiplier.png",
+    "figures/weighted-prime-count.png",
+    "one-page.md",
+    "replay/README.md",
+    "white-paper.md"
+  ],
+  "white-paper.md": [
+    "GAPS.md",
+    "SOURCES.md",
+    "chapters/01-what-was-proved.md",
+    "chapters/02-weighted-prime-count.md",
+    "chapters/03-building-the-construction.md",
+    "chapters/04-short-forms.md",
+    "chapters/05-independent-directions.md",
+    "chapters/06-determinant-lower-bound.md",
+    "chapters/07-combining-the-estimates.md",
+    "chapters/08-ruling-out-off-line-zeros.md",
+    "chapters/09-verification-and-open-work.md",
+    "one-page.md",
+    "replay/README.md",
+    "ten-part-guide.md"
+  ]
+}
