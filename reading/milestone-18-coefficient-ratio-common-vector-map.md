@@ -1,0 +1,59 @@
+# Source map for the coefficient ratio and common Schwartz vector
+
+[Reading guide](README.md) · [25 steps](route.md) · [Evidence and limits](evidence.md)
+
+This map covers audit rows 19 and 20 in the earlier audit (earlier editorial record). The [chapter](milestone-18-coefficient-ratio-common-vector.md) has SHA-256 `e40fc5913d88674fa724d99e935ab3ac52fd4e2202cf99f865e25c72ac224115`. Formal links use revision `72fead102f663d5c7a407964a13dc0cf9d977207`. Liu's exposition is [31.23(a)–(c), pp. 278–279][liu] and the adjoint comparison is [31.24, pp. 279–280][liu-adjoint].
+
+| Seam | Source at the pinned revision | What crosses the seam |
+| --- | --- | --- |
+| Definition and signs of scalar factors | [LargeTriple 427–434][ratio], [FiniteTateIntegral 47–76][product] and [78–115][recursion] | A squared norm at the identity divided by a positive product. $`L_*(0)=1`$, $`L_*(-k)=L_*(k)^{-1}`$, and the increment from $`d`$ to $`d+1`$ uses $`(L^\sharp)^2`$. Positivity uses partial $`L`$-value nonvanishing for positive weights at arguments at least one. |
+| Intermediate exchange with input ratio | [LargeTriple 436–459][large-interface], [TheoremForPartners 274–307][tower] and [309–363][exchange] | Fix the upper $`v`$ and small-side datum before the character. The standard-data descent carries the input ratio, even when it vanishes. The matched-function step uses the intermediate exchange, which precedes the final theorem. The ordered triple is $`(W,V,U)`$, with exponent $`\mathrm{rk}(V)-\mathrm{rk}(W)/2`$. |
+| Determinant multiplier and adjoint phase | [Defs 149–187][twist], [TheoremForPartners 194–232][adjoint] and [346–363][exchange-adjoint] | The second character contributes its inverse at the source determinant. Multiplying by $`\gamma(\det g)`$ converts the left side to twists $`(\gamma,1)`$. Adjoint and opposite-space identifications take the right side to $`(U,W)`$ with twists $`(\gamma,\gamma)`$, the same quotient integral under transport, and a unit scalar multiplying the coefficient. |
+| Positive exponent and zero source | [TheoremForPartners 598–630][positive], [LineGaussSums 70–90][standard] and [153–166][matching], [FunctionalEquation 247–263][source-zero] | In $`(J,J,0)`$ the finite empty datum is one and the zero-side vacuum kernel has the source-point phase $`\gamma(\det g)`$ in the exchange. It cancels the identical multiplier on the $`(J,J)`$ side. This produces a constant target integral $`c_+m_0`$ and a real output $`y`$ common to the characters. |
+| Negative exponent and zero target | [TheoremForPartners 642–678][negative], [FunctionalEquation 156–163][identity] and [227–245][target-zero] | In $`(J,0,J)`$ the empty row completes $`I_{2k}`$. With twists $`(\gamma,1)`$ the zero-target kernel contributes $`m_0\xi`$ after integration. The source integral of the same $`(J,J)`$ datum is multiplied by $`c_-`$. The complex evaluation $`\xi`$ uses the character-independent output on the zero-dimensional Hom space. |
+| Shared quotient integral and cancellation | [ThetaLiftConvergence 521–537][fubini], [TheoremForPartners 565–588][swap] and [686–714][square] | Use the same absolutely integrable kernel in opposite integration orders with the same two quotient measures. Cancel the common positive $`m_J`$ and the $`m_0`$ from both zero-space sides. Multiply the coefficient norm identities to fix the square of the ratio. This argument includes zero coefficients and $`k=0`$. |
+| Nonempty and empty character families | [TheoremForPartners 538–563][one-character] and [716–735][choose] | Fixed-character positive mass produces one witness at a reference character. Fix that vector when applying the constant-square identity to all characters. One uses nonnegativity to take the positive square root. The empty family uses the vacuum and scalar $`1`$. |
+| Cone image and inverse scale | [ConeImage 396–442][image] and [444–471][rescale] | The source section is chosen before $`\mathfrak c`$ and the cone weight is a positive character-independent Mellin integral. The normalized statement applies the image to $`B(d+1)^{-1}u`$, then uses linearity for all characters. |
+| Plane formula and ratio | [LargeSideConstantTerm 853–871][plane], [LargeTriple 383–425][constant] and [TheoremForPartners 745–784][add] | For lower ranks $`(2d,2d)`$ the formula has lower exponent $`d`$ and positive cone parameter $`d+1`$. The upper integral equals its average against probability radical Haar at $`(1,1)`$. The empty row block gives the ordinary square section. The same $`L^\sharp(d+1)^2`$ occurs in numerator and denominator. |
+| Fixed real vector under same signs | [RemovingPlanes 202–217][move] and [TheoremForPartners 786–803][signs] | Landherr transport in the given coordinates moves the source point and introduces a unit phase. Apply constancy on the adapted comparator and take the squared modulus; the rank gives the same denominator. |
+| Base and induction step | [RemovingPlanes 240–258][adapted] and [TheoremForPartners 805–842][induction] | Relabel the adapted direct sum by a sign-preserving bijection. When $`q>0`$, the lower model $`H\oplus(H^{q-1}\oplus J)`$ has $`2(k+q)`$ dimensions and $`q`$ negative signs. Add one plane, then transport to $`H\oplus W`$, keeping the new vector fixed and multiplying the lower scalar by the positive plane factor. |
+| Later consumer | [TheoremForPartners 995–1029][consumer] and [Liu 31.1, p. 280][liu-consumer] | The final exchange invokes the common ratio to fix the input scalar independently of the character. In the nonempty case the size law forces the exchange coefficient to be nonzero. The matched grid and the peak estimate are downstream. |
+
+The local inputs are the [equal-rank and fixed-character chapter](milestone-18-equal-rank-positive-mass.md) at `a551db1c30733ea9c4b648d4275b65434574068050713d4c2bf52fc0f76eaf21`, the [normalized line calculation](normalized-line-constant-term.md) at `51398169138fc4944a47ac57f343663b1e4c82284b06bf40b4669e03eda74c74`, the [mixed-model comparison](milestone-18-mixed-model-quotient-measures.md) at `e10068959ee048d0832ef32dc76cf03835d8071e350c1915daebe038b0c0456a`, and the [Step 27 matching bridge](c-standard-data-exchange.md) at `a80147e8725450a4c6d731d9f172645046f2add47a49fb9c898dcae3ba70c844`. The bridge is invoked at the intermediate, possibly zero coefficient, via the pinned equivariant kernel argument. Neither its final nonzero-ratio application nor the full exchange theorem is a premise here.
+
+The [finite controls](../calculations/reading/check_milestone_18_coefficient_ratio.py) exercise the orientations, phase, masses, square, quantifiers and plane normalization with exact finite arithmetic. Analytic existence, absolute integrability, Landherr transport, Schwartz continuation and $`L`$-value nonvanishing enter at the named inputs.
+
+[liu]: https://hexagonmath.org/pdf/2611.01236v1#page=278
+[liu-adjoint]: https://hexagonmath.org/pdf/2611.01236v1#page=279
+[liu-consumer]: https://hexagonmath.org/pdf/2611.01236v1#page=280
+[ratio]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/LargeTriple.lean#L427-L434
+[product]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean#L47-L76
+[recursion]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean#L78-L115
+[large-interface]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/LargeTriple.lean#L436-L459
+[tower]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L274-L307
+[exchange]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L309-L363
+[twist]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/Weil/DualPair/Defs.lean#L149-L187
+[adjoint]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L194-L232
+[exchange-adjoint]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L346-L363
+[positive]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L598-L630
+[standard]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/SiegelWeil/Tower/LineGaussSums.lean#L70-L90
+[matching]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/SiegelWeil/Tower/LineGaussSums.lean#L153-L166
+[source-zero]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/SiegelWeil/Tower/FunctionalEquation.lean#L247-L263
+[negative]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L642-L678
+[identity]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/SiegelWeil/Tower/FunctionalEquation.lean#L156-L163
+[target-zero]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/SiegelWeil/Tower/FunctionalEquation.lean#L227-L245
+[fubini]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/Weil/DualPair/ThetaLiftConvergence.lean#L521-L537
+[swap]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L565-L588
+[square]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L686-L714
+[one-character]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L538-L563
+[choose]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L716-L735
+[image]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/ConeImage.lean#L396-L442
+[rescale]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/ConeImage.lean#L444-L471
+[plane]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean#L853-L871
+[constant]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/LargeTriple.lean#L383-L425
+[add]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L745-L784
+[move]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/RemovingPlanes.lean#L202-L217
+[signs]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L786-L803
+[adapted]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/RemovingPlanes.lean#L240-L258
+[induction]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L805-L842
+[consumer]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Determinant/Exchange/TheoremForPartners.lean#L995-L1029

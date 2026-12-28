@@ -31,6 +31,12 @@ AI agents drafted this explanation for The Million Dollar AI Studio Ltd. Indepen
 
 See [other public explanations](OTHER-EXPLANATIONS.md) for different routes through the proof and its background.
 
+## New working edition, December 2026
+
+[Start with the first nonzero term](reading/first-term.md) · [Read the conditional paper](reading/paper.md) · [School course](reading/school-reader.md) · [25-step index](reading/route.md) · [Research library](reading/catalogue.md)
+
+The [new reading edition](reading/README.md) develops the signed prime estimate and analytic conclusion from named premises. Its [source and evidence record](reading/evidence.md) explains which results remain imported. There is no claim of a complete elementary proof or human referee acceptance. [Run the calculations](calculations/reading/README.md) or inspect the [original-export notebook](replay/original/README.md). The last recorded stage of that separate attempt was launch, with no final result in this edition.
+
 ## Cite, reuse or report a correction
 
 Use [the citation file](CITATION.cff) and include the commit you read. Cite the original proof separately when discussing the theorem. The original prose, figures and calculation outputs are available under CC BY 4.0, and the Python scripts are available under the MIT License. [Citation guidance](STUDY-GUIDE.md#cite-a-specific-version) · [Licence terms](LICENSE.md) · [Report an error](STUDY-GUIDE.md#report-a-correction)
