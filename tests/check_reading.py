@@ -56,10 +56,25 @@ def must_fail(fn, *args):
     raise RuntimeError("negative control was accepted")
 
 
+def check_step20(text):
+    require("Historical review receipts are unavailable in this edition." in text,
+            "Step 20 must disclose the missing historical review receipts")
+    require(not re.search(r"\[ledger\]|review ledger|\b[0-9a-f]{8}\b|passed twice|scoped pass",
+                          text, re.IGNORECASE), "Step 20 implies unsupported historical review")
+    rows = re.findall(r"^\| (\d+)\. .*? \| (.*?) \| .+ \|$", text, re.MULTILINE)
+    require([n for n, _ in rows] == [str(n) for n in range(1, 10)] and
+            all("](" in cell for _, cell in rows), "Step 20 needs nine linked derivations")
+
+
 def main():
     sums = {name: expected for expected, name in
             (s.split("  ", 1) for s in (root / "SHA256SUMS").read_text("utf8").splitlines())}
     pages = sorted(reading.glob("*.md"))
+    step20 = (reading / "milestone-20-map.md").read_text("utf8")
+    check_step20(step20)
+    must_fail(check_step20, step20 + "\nSHA-256 prefixes resolve in the [review ledger][ledger].")
+    must_fail(check_step20, step20 + "\nscoped pass 8772dba7.")
+    must_fail(check_step20, step20.replace("| 9. ", "| 10. "))
     catalogue = (reading / "catalogue.md").read_text("utf8")
     require(len(pages) == 161, "unexpected reading list")
     for page in pages:
